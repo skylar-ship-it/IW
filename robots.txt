@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /login.html
+Disallow: /portal.html
+Disallow: /welcome.html
+Disallow: /welcome-1.html
+Disallow: /onboarding.html
+
+Sitemap: https://implantedwisdomcollective.com/sitemap.xml
