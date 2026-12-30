@@ -1,454 +1,100 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Partner With Us — Implanted Wisdom</title>
-<meta property="og:title" content="Partner With Implanted Wisdom">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://implantedwisdomcollective.com/og-image.png">
-<meta property="og:url" content="https://implantedwisdomcollective.com/partner.html">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://implantedwisdomcollective.com/og-image.png">
-
-<meta name="description" content="Partner with Implanted Wisdom — a boutique consulting and growth partner for oral surgery and full-arch programs. Request an introduction call.">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<html lang="en"><head><meta charset="utf-8"><title>Partner With Us — Implanted Wisdom</title>
+<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Partner with Implanted Wisdom — a boutique consulting and growth partner for oral surgery and full-arch programs. Request an introduction call."><meta property="og:title" content="Partner With Us — Implanted Wisdom"><meta property="og:description" content="Partner with Implanted Wisdom — a boutique consulting and growth partner for oral surgery and full-arch programs. Request an introduction call."><meta property="og:type" content="website"><meta property="og:image" content="https://implantedwisdomcollective.com/og-image.png"><meta property="og:url" content="https://implantedwisdomcollective.com/partner.html">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-/* ============================================================
-   IMPLANTED WISDOM — B2B PLATFORM SITE
-   Shared stylesheet. Brand tokens from Brand Identity System 2026.
-   ============================================================ */
-
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,300;1,500;1,600&family=Jost:wght@300;400;500;600&family=Courier+Prime:wght@400;700&display=swap');
-
-:root{
-  /* Color */
-  --ink:#1E1612;        /* Warm Ink — primary dark */
-  --espresso:#2D241F;   /* Espresso — hero/section dark */
-  --gold:#C9A96E;       /* Antique Gold — primary accent */
-  --gold-soft:#d9c099;
-  --gold-deep:#a8874e;
-  --teal:#245C5C;       /* Dark Teal — section/CTA accent */
-  --teal-deep:#1c4a4a;
-  --cream:#F7F2EC;      /* Warm Cream — card/quote bg */
-  --white:#FFFFFF;
-  --ink-70:rgba(30,22,18,.92);
-  --cream-70:rgba(247,242,236,.96);
-  --hairline:rgba(201,169,110,.30);
-
-  /* Type */
-  --display:'Cormorant Garamond', Georgia, serif;
-  --body:'Jost', system-ui, sans-serif;
-  --mono:'Courier Prime', monospace;
-
-  --maxw:1180px;
-}
-
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-[id]{scroll-margin-top:134px}
-body{
-  font-family:var(--body);
-  font-weight:300;
-  font-size:16px;
-  line-height:1.75;
-  color:var(--ink);
-  background:var(--white);
-  -webkit-font-smoothing:antialiased;
-}
-img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-
-/* ---------- Typography helpers ---------- */
-h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.1;letter-spacing:.005em}
-h1{font-size:clamp(2.6rem,6vw,4.6rem);font-weight:300}
-h2{font-size:clamp(2rem,4vw,3rem)}
-h3{font-size:clamp(1.4rem,2.4vw,1.9rem)}
-.italic-gold{font-style:italic;color:var(--gold);font-weight:300}
-.label{
-  font-family:var(--body);font-weight:500;text-transform:uppercase;
-  letter-spacing:.18em;font-size:0.83rem;color:var(--gold);
-}
-.label.teal{color:var(--teal)}
-.mono{font-family:var(--mono);letter-spacing:.02em}
-.lead{font-size:1.15rem;line-height:1.7;color:var(--ink-70);max-width:62ch}
-.tm{font-size:.62em;vertical-align:.55em;font-family:var(--body);font-weight:500}
-
-/* ---------- Layout ---------- */
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
-section{padding:96px 0}
-.section-dark{background:var(--espresso);color:var(--cream)}
-.section-dark .lead{color:var(--cream-70)}
-.section-ink{background:var(--ink);color:var(--cream)}
-.section-ink .lead{color:var(--cream-70)}
-.section-cream{background:var(--cream)}
-.section-teal{background:var(--teal);color:var(--cream)}
-.section-teal .lead{color:var(--cream-70)}
-.section-teal .label{color:var(--gold-soft)}
-.eyebrow{margin-bottom:18px}
-.center{text-align:center}
-.center .lead{margin-left:auto;margin-right:auto}
-.narrow{max-width:760px}
-
-/* ---------- Header / Nav — floating frosted pill ---------- */
-.site-header{position:absolute;top:0;left:0;right:0;z-index:50;background:transparent;pointer-events:none}
-.nav{display:flex;align-items:center;justify-content:space-between;
-  height:auto;max-width:none;margin:0;padding:16px 26px;position:relative}
-.brand{display:flex;align-items:center;gap:12px;color:var(--cream);pointer-events:auto}
-.brand .brand-logo{height:56px;width:auto;display:block;object-fit:contain}
-.brand .wordmark{line-height:1.05}
-.brand .wordmark .name{font-family:var(--display);font-weight:600;font-size:1.35rem;color:var(--cream)}
-.pillnav{pointer-events:auto;position:fixed;left:50%;top:20px;transform:translateX(-50%);z-index:60;
-  display:flex;align-items:center;gap:34px;
-  background:rgba(250,248,244,.5);backdrop-filter:blur(16px) saturate(1.2);
-  -webkit-backdrop-filter:blur(16px) saturate(1.2);
-  border-radius:999px;padding:17px 38px;border:0;
-  box-shadow:0 14px 44px -22px rgba(30,22,18,.22)}
-.pillnav a{font-family:var(--body);font-weight:500;font-size:.97rem;letter-spacing:.01em;
-  color:var(--ink);transition:color .2s;white-space:nowrap}
-.pillnav a:hover,.pillnav a.active{color:var(--gold-deep)}
-.navright{display:flex;align-items:center;gap:10px;pointer-events:auto}
-.nav-cta{font-family:var(--body);font-weight:500;font-size:.92rem;letter-spacing:.04em;
-  background:var(--gold);color:var(--ink);padding:14px 26px;border-radius:999px;transition:all .25s;white-space:nowrap}
-.nav-cta:hover{background:var(--gold-soft);transform:translateY(-1px)}
-.nav-toggle{display:none;pointer-events:auto;background:rgba(250,248,244,.6);
-  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-  border:1px solid rgba(255,255,255,.55);border-radius:999px;width:48px;height:48px;
-  color:var(--ink);font-size:1.4rem;cursor:pointer;box-shadow:0 10px 30px -16px rgba(30,22,18,.3)}
-
-/* ---------- Buttons ---------- */
-.btn{
-  display:inline-block;font-family:var(--body);font-weight:500;
-  text-transform:uppercase;letter-spacing:.14em;font-size:0.9rem;
-  padding:15px 30px;border-radius:2px;cursor:pointer;transition:all .22s;border:1px solid transparent;
-}
-.btn-gold{background:var(--gold);color:var(--ink)}
-.btn-gold:hover{background:var(--gold-soft);transform:translateY(-1px)}
-.btn-outline{border-color:var(--gold);color:var(--gold);background:transparent}
-.btn-outline:hover{background:var(--gold);color:var(--ink)}
-.btn-outline-ink{border-color:var(--ink);color:var(--ink);background:transparent}
-.btn-outline-ink:hover{background:var(--ink);color:var(--cream)}
-.btn-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:34px}
-.center .btn-row{justify-content:center}
-.btn-row.center{justify-content:center}
-
-/* ---------- Hero ---------- */
-.hero{position:relative;overflow:hidden;background:var(--espresso);color:var(--cream);
-  padding:120px 0 110px}
-.hero::after{ /* IW watermark */
-  content:"IW";position:absolute;right:-2%;top:46%;transform:translateY(-50%);
-  font-family:var(--display);font-weight:600;font-size:clamp(14rem,32vw,30rem);
-  color:rgba(201,169,110,.06);pointer-events:none;line-height:.8;
-}
-.hero .wrap{position:relative;z-index:2;max-width:880px}
-.hero h1{margin:14px 0 22px;color:var(--cream)}
-.hero .lead{color:var(--cream-70)}
-.hero-sub{font-family:var(--display);font-style:italic;color:var(--gold);
-  font-size:clamp(1.3rem,2.6vw,1.9rem);margin-top:8px;font-weight:300}
-
-/* ---------- Cards / grids ---------- */
-.grid{display:grid;gap:24px}
-.grid-2{grid-template-columns:repeat(2,1fr)}
-.grid-3{grid-template-columns:repeat(3,1fr)}
-.grid-4{grid-template-columns:repeat(4,1fr)}
-.card{
-  background:var(--white);border:1px solid var(--hairline);border-radius:4px;
-  padding:34px 30px;transition:transform .2s,box-shadow .2s;
-}
-.section-cream .card{background:var(--white)}
-.card:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(30,22,18,.08)}
-.card .num{font-family:var(--mono);color:var(--gold);font-size:0.94rem;letter-spacing:.1em;display:block;margin-bottom:14px}
-.card h3{margin-bottom:12px}
-.card p{color:var(--ink-70);font-size:.96rem}
-.card-dark{background:rgba(247,242,236,.04);border-color:rgba(201,169,110,.22)}
-.card-dark h3{color:var(--cream)}
-.card-dark p{color:var(--cream-70)}
-
-/* stat */
-.stat .figure{font-family:var(--display);font-size:3rem;color:var(--gold);font-weight:300;line-height:1}
-.stat .cap{font-family:var(--body);font-weight:500;text-transform:uppercase;letter-spacing:.12em;
-  font-size:0.83rem;color:var(--ink-70);margin-top:10px}
-.section-dark .stat .cap,.section-teal .stat .cap{color:var(--cream-70)}
-.placeholder-tag{display:inline-block;font-family:var(--mono);font-size:0.71rem;letter-spacing:.08em;
-  text-transform:uppercase;color:var(--teal);background:rgba(36,92,92,.10);
-  border:1px dashed rgba(36,92,92,.4);padding:2px 8px;border-radius:3px;margin-top:8px}
-.section-dark .placeholder-tag{color:var(--gold-soft);background:rgba(201,169,110,.08);border-color:rgba(201,169,110,.4)}
-
-/* split */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-.split.flip .split-media{order:-1}
-
-/* quote */
-.quote-block{background:var(--cream);border-left:3px solid var(--gold);padding:40px 44px;border-radius:4px}
-.quote-block p{font-family:var(--display);font-style:italic;font-size:1.5rem;color:var(--ink);line-height:1.45}
-.quote-block .who{font-family:var(--body);font-style:normal;font-weight:500;
-  text-transform:uppercase;letter-spacing:.12em;font-size:0.85rem;color:var(--teal);margin-top:18px}
-
-/* compare table */
-.compare{width:100%;border-collapse:collapse;margin-top:30px;background:var(--white);border-radius:4px;overflow:hidden}
-.compare th,.compare td{padding:18px 22px;text-align:left;border-bottom:1px solid var(--hairline);font-size:.95rem}
-.compare thead th{background:var(--ink);color:var(--cream);font-family:var(--body);font-weight:500;
-  text-transform:uppercase;letter-spacing:.1em;font-size:0.85rem}
-.compare thead th:last-child{background:var(--teal)}
-.compare td:first-child{font-weight:500;color:var(--ink)}
-.compare td .x{color:#b06a52}
-.compare td .check{color:var(--teal);font-weight:600}
-
-/* steps */
-.steps{counter-reset:step;display:grid;gap:0}
-.step{display:grid;grid-template-columns:64px 1fr;gap:24px;padding:30px 0;border-bottom:1px solid var(--hairline)}
-.step:last-child{border-bottom:0}
-.step .dot{counter-increment:step;width:50px;height:50px;border-radius:50%;border:1px solid var(--gold);
-  color:var(--gold);font-family:var(--display);font-size:1.4rem;display:flex;align-items:center;justify-content:center}
-.step .dot::before{content:counter(step)}
-.step h3{margin-bottom:8px}
-.step p{color:var(--ink-70);max-width:60ch}
-
-/* model layers */
-.layer{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:start;
-  padding:30px;background:rgba(247,242,236,.04);border:1px solid rgba(201,169,110,.22);
-  border-radius:4px;margin-bottom:18px}
-.layer .lyr-label{font-family:var(--mono);color:var(--gold);font-size:0.9rem;letter-spacing:.06em;
-  white-space:nowrap;padding-top:6px}
-.layer h3{color:var(--cream);margin-bottom:8px}
-.layer p{color:var(--cream-70);font-size:.96rem}
-
-/* ladder */
-.ladder{display:grid;gap:14px}
-.rung{display:flex;align-items:center;gap:20px;padding:22px 26px;border:1px solid var(--hairline);
-  border-radius:4px;background:var(--white)}
-.rung .tier{font-family:var(--mono);color:var(--teal);font-size:0.9rem;letter-spacing:.08em;min-width:120px}
-.rung .desc{color:var(--ink-70);font-size:.95rem}
-.rung strong{color:var(--ink);font-weight:500}
-
-/* form */
-.form-card{background:var(--cream);border-radius:6px;padding:44px;border:1px solid var(--hairline)}
-.field{margin-bottom:20px}
-.field label{display:block;font-family:var(--body);font-weight:500;text-transform:uppercase;
-  letter-spacing:.1em;font-size:0.83rem;color:var(--teal);margin-bottom:8px}
-.field input,.field select,.field textarea{
-  width:100%;padding:13px 14px;border:1px solid var(--hairline);border-radius:3px;
-  font-family:var(--body);font-size:.95rem;background:var(--white);color:var(--ink)}
-.field textarea{min-height:120px;resize:vertical}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold)}
-
-/* CTA band */
-.cta-band{background:var(--teal);color:var(--cream);text-align:center}
-.cta-band h2{color:var(--cream)}
-.cta-band .lead{margin:18px auto 0;color:var(--cream-70)}
-
-/* ---------- Footer ---------- */
-.site-footer{background:var(--ink);color:var(--cream-70);padding:64px 0 30px;font-size:.9rem}
-.footer-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;padding-bottom:40px;
-  border-bottom:1px solid rgba(201,169,110,.18)}
-.footer-grid h4{font-family:var(--body);font-weight:500;text-transform:uppercase;letter-spacing:.14em;
-  font-size:0.83rem;color:var(--gold);margin-bottom:16px}
-.footer-grid a{display:block;color:var(--cream-70);margin-bottom:9px;transition:color .2s}
-.footer-grid a:hover{color:var(--gold)}
-.footer-contact .mono{display:block;color:var(--cream-70);margin-bottom:8px;font-size:0.99rem}
-.footer-logo{height:54px;width:auto;display:block;margin-bottom:16px;object-fit:contain}
-.footer-brand .name{font-family:var(--display);font-size:1.5rem;color:var(--cream)}
-.footer-brand .sub{font-family:var(--body);font-weight:500;text-transform:uppercase;
-  letter-spacing:.2em;font-size:0.69rem;color:var(--gold);margin-top:4px}
-.footer-brand p{margin-top:16px;max-width:34ch;font-size:1.01rem}
-.footer-legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
-  padding-top:24px;font-family:var(--mono);font-size:0.83rem;letter-spacing:.04em;color:rgba(247,242,236,.8)}
-
-/* ---------- Responsive ---------- */
-@media(max-width:880px){
-  .brand .brand-logo{height:44px}
-  .brand .wordmark .name{font-size:1.1rem}
-  .pillnav{display:none}
-  .pillnav.open{display:flex;flex-direction:column;gap:4px;position:fixed;left:16px;right:16px;top:78px;
-    transform:none;border-radius:24px;padding:18px 24px;align-items:stretch;
-    background:rgba(250,248,244,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
-  .pillnav.open a{padding:12px 4px;font-size:1.05rem;border-bottom:1px solid rgba(201,169,110,.18)}
-  .pillnav.open a:last-child{border-bottom:0}
-  .nav-cta{display:none}
-  .nav-toggle{display:block;position:fixed;top:16px;right:16px;z-index:60}
-  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
-  .split{grid-template-columns:1fr;gap:34px}
-  .split.flip .split-media{order:0}
-  .footer-grid{grid-template-columns:1fr}
-  section{padding:64px 0}
-  .layer{grid-template-columns:1fr;gap:12px}
-}
-
-</style>
-</head>
-<body>
-
-<header class="site-header">
-  <nav class="nav">
-    <a class="brand" href="index.html">
-      <img class="brand-logo" src="https://raw.githubusercontent.com/skylar-ship-it/IW/main/logo3D.png" alt="Implanted Wisdom logo">
-      <span class="wordmark">
-        <span class="name">Implanted Wisdom</span>
-      </span>
-    </a>
-    <div class="pillnav" id="pillnav">
-      <a href="index.html">Home</a>
-      <a href="the-system.html">The System</a>
-      <a href="training-tech.html">Training &amp; Tech</a>
-      <a href="https://portal.implantedwisdom.com/">Log In</a>
-    </div>
-    <div class="navright">
-      <a href="partner.html" class="nav-cta">Partner With Us</a>
-      <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('pillnav').classList.toggle('open')">≡</button>
-    </div>
-  </nav>
-</header>
-
-<!-- HERO -->
-<section class="hero" style="padding:160px 0 84px">
-  <div class="wrap">
-    <p class="label eyebrow">Partner With Implanted Wisdom</p>
-    <h1>Let's build your <span class="italic-gold">full-arch program.</span></h1>
-    <p class="lead" style="margin-top:24px">One surgeon or a group, it starts the same way: a focused conversation about your goals and how IW would deploy in your practice.</p>
-    <div class="btn-row">
-      <a href="#book" class="btn btn-gold">Request an Introduction Call</a>
-    </div>
-  </div>
-</section>
-
-<!-- PROCESS -->
-<section class="section-cream">
-  <div class="wrap">
-    <div class="center narrow" style="margin:0 auto 30px">
-      <p class="label teal eyebrow">The Path to Partnership</p>
-      <h2>Four steps, no guesswork.</h2>
-    </div>
-    <div class="steps narrow" style="margin:0 auto">
-      <div class="step"><div class="dot"></div><div>
-        <h3>Introduction Call</h3>
-        <p>30 minutes on your practice, your full-arch goals, and fit. No obligation.</p>
-      </div></div>
-      <div class="step"><div class="dot"></div><div>
-        <h3>Program Design &amp; Model Review</h3>
-        <p>We map the system to your practice and walk through how we would work together — scope and timeline.</p>
-      </div></div>
-      <div class="step"><div class="dot"></div><div>
-        <h3>Onboarding</h3>
-        <p>We stand up the protocol, technology, marketing, and CRM before your first cases.</p>
-      </div></div>
-      <div class="step"><div class="dot"></div><div>
-        <h3>Launch &amp; Scale</h3>
-        <p>First cases run with mentorship in the room, then the program scales.</p>
-      </div></div>
-    </div>
-  </div>
-</section>
-
-<!-- WHO IT'S FOR -->
-<section class="section-ink">
-  <div class="wrap">
-    <div class="center narrow" style="margin:0 auto 40px">
-      <p class="label eyebrow">Who This Is For</p>
-      <h2 style="color:var(--cream)">From private practice to enterprise.</h2>
-      <p class="lead" style="margin:14px auto 0">A boutique consultancy for the oral healthcare specialist — at any size.</p>
-    </div>
-    <div class="grid grid-3">
-      <div class="card card-dark"><h3 style="color:var(--cream)">Private &amp; Small Practices</h3><p>Add or sharpen full-arch without building the infrastructure from scratch.</p></div>
-      <div class="card card-dark"><h3 style="color:var(--cream)">Multi-Surgeon Groups</h3><p>Standardize full-arch across surgeons — one protocol, one standard.</p></div>
-      <div class="card card-dark"><h3 style="color:var(--cream)">Enterprise &amp; Growth-Minded Owners</h3><p>A defensible, repeatable program built to last and scale.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- BOOK + MODEL -->
-<section class="section-cream" id="book">
-  <div class="wrap">
-    <div class="split">
-      <div>
-        <p class="label teal eyebrow">Start Here</p>
-        <h2>Request an introduction call.</h2>
-        <p class="lead" style="margin-top:18px">Tell us about your practice and we'll follow up to schedule.</p>
-      </div>
-
-      <div class="form-card" id="model">
-        <form id="introForm" onsubmit="return iwSendIntro(event)">
-          <div class="field">
-            <label>Name</label>
-            <input type="text" name="name" placeholder="Dr. Jane Smith" required>
-          </div>
-          <div class="field">
-            <label>Practice / Group</label>
-            <input type="text" name="practice" placeholder="Practice name" required>
-          </div>
-          <div class="field">
-            <label>Email</label>
-            <input type="email" name="email" placeholder="you@practice.com" required>
-          </div>
-          <div class="field">
-            <label>Phone</label>
-            <input type="tel" name="phone" placeholder="(000) 000-0000">
-          </div>
-          <div class="field">
-            <label>Number of surgeons</label>
-            <select name="surgeons">
-              <option>1</option>
-              <option>2–3</option>
-              <option>4–6</option>
-              <option>7+</option>
-            </select>
-          </div>
-          <div class="field">
-            <label>Anything we should know?</label>
-            <textarea name="notes" placeholder="Your goals for full-arch, current case volume, timeline…"></textarea>
-          </div>
-          <button type="submit" class="btn btn-gold" style="width:100%">Request My Introduction Call</button>
-          <p class="mono" style="font-size:0.76rem;color:var(--ink-70);margin-top:14px;text-align:center">Opens your email app with your details filled in — just press Send.</p>
-        </form>
-        <div id="thanks" style="display:none;text-align:center;padding:30px 0">
-          <h3 style="color:var(--teal)">Thank you.</h3>
-          <p class="lead" style="margin:14px auto 0">Your email app should have opened with your request — press Send and we'll be in touch within one business day. If nothing opened, email <a href="mailto:skylar@implantedwisdom.com">skylar@implantedwisdom.com</a>.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CLOSING NOTE -->
-<section class="section-teal">
-  <div class="wrap narrow center">
-    <p class="label eyebrow" style="color:var(--gold-soft)">An Authentic, Long-Term Partnership</p>
-    <h2 style="color:var(--cream)">We win when you win.</h2>
-    <p class="lead">A genuine, long-term partnership built on mutual learning — we grow as your program grows.</p>
-  </div>
-</section>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <img class="footer-logo" src="https://raw.githubusercontent.com/skylar-ship-it/IW/main/logo3D.png" alt="Implanted Wisdom logo">
-        <span class="name">Implanted Wisdom</span>
-        <h4 style="margin-top:20px">IW Affirmations</h4>
-        <p style="font-family:var(--display);font-size:1.3rem;color:var(--cream);margin-bottom:8px"><span style="color:var(--gold);font-weight:700">I</span> <span style="color:var(--cream);font-weight:700">W</span>ill be the change.</p>
-        <p style="font-size:0.88rem;color:var(--cream-70);max-width:34ch">We believe in affirmations and visualize an abundant future together.</p>
-      </div>
-      <div>
-        <h4>Platform</h4>
-        <a href="the-system.html">The System</a>
-        <a href="training-tech.html">Training &amp; Tech</a>
-        <a href="partner.html">Partner With Us</a>
-        <a href="https://portal.implantedwisdom.com/">Partner Login</a>
-      </div>
-    </div>
-    <div class="footer-legal">
-      <span>© 2026 Implanted Wisdom</span>
-    </div>
-  </div>
-</footer>
-
-<script>
-function iwSendIntro(e){e.preventDefault();var f=e.target,v=function(n){return (f.elements[n]&&f.elements[n].value||'').trim();};
-var body='Name: '+v('name')+'\nPractice / Group: '+v('practice')+'\nEmail: '+v('email')+'\nPhone: '+v('phone')+'\nNumber of surgeons: '+v('surgeons')+'\n\nNotes:\n'+v('notes')+'\n\n(Sent from implantedwisdomcollective.com/partner.html)';
-var subj='IW Introduction Call Request: '+v('name')+' / '+v('practice');
-window.location.href='mailto:skylar@implantedwisdom.com?cc=eric@pulveroralsurgery.com&subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
-f.style.display='none';document.getElementById('thanks').style.display='block';return false;}
-</script>
-</body>
-</html>
+@font-face{font-family:Libertinus;src:url(fonts/libertinus.woff2) format("woff2");font-display:swap}
+@font-face{font-family:InterV;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@property --a{syntax:"<angle>";inherits:true;initial-value:0deg}
+:root{color-scheme:light;--night:#0f2a2a;--teal:#1c3532;--mid:#245c5c;--gold:#c9a96e;--lit:#e6cf9f;--ink:#1e1612;--cream:#f7f2ec;--soft:#54504b;--g:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.65 InterV,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Libertinus,Georgia,serif;font-weight:400;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,6vw,90px);line-height:1;letter-spacing:-.012em}h2{font-size:clamp(36px,4.8vw,62px);line-height:1.06}h3{font-size:clamp(25px,2.5vw,33px);line-height:1.18}
+p{margin:0;max-width:62ch;text-wrap:pretty}img{display:block;max-width:100%;height:auto}a{color:inherit;text-underline-offset:4px}ul{margin:0;padding:0;list-style:none}
+.in{max-width:1240px;margin:auto}section{padding:clamp(72px,9.5vw,136px) var(--g)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;background:var(--gold);color:var(--ink);font-weight:550;text-decoration:none;border-radius:2px}.btn:hover{background:var(--lit)}.btn.o{background:none;color:inherit;border:1px solid currentColor}.row{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.cream{background:var(--cream)}.night{background:var(--night);color:var(--cream)}.tealb{background:var(--teal);color:var(--cream)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(40px,7vw,110px)}.lead{font-size:19px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px clamp(28px,4vw,64px);margin-top:56px}.g3>div{border-top:2px solid var(--gold);padding-top:20px}.g3 p{margin-top:12px;font-size:16px}
+.kick{font-weight:600;color:var(--mid);margin-bottom:8px}.night .kick,.tealb .kick{color:var(--lit)}
+header{position:sticky;top:0;z-index:9;background:var(--night);color:var(--cream);padding:0 var(--g)}
+header .in{display:flex;align-items:center;gap:26px;min-height:76px}header .lg{display:flex;align-items:center;gap:14px;text-decoration:none;font:400 19px Libertinus,Georgia,serif;letter-spacing:.16em;color:var(--lit);white-space:nowrap}header .lg img{height:46px;width:auto}
+header nav{margin-left:auto;display:flex;align-items:center;gap:28px;font-size:15px}header nav a{flex:none;text-decoration:none;padding:12px 0;white-space:nowrap}header nav a:hover,header nav a.now{color:var(--lit)}header nav a.pw{background:var(--gold);color:var(--ink);padding:10px 18px;border-radius:2px;font-weight:550}
+@media(max-width:900px){header .in{flex-wrap:wrap;gap:0 20px;padding:12px 0 4px}header nav{margin:0;width:100%;gap:22px;overflow-x:auto}header nav a.pw{order:-1}header .lg img{height:38px}header .lg{font-size:16px}.two,.g3{grid-template-columns:1fr}.g3{gap:34px}}
+.top{background:#0b2b2c;color:var(--cream);padding-block:clamp(80px,11vw,160px)}.top p{margin-top:24px;font-size:20px;color:#dfe6e2}
+.hero{background:#0b2b2c;color:var(--cream);padding:0;overflow:hidden}.hero .in{max-width:none;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);min-height:min(820px,calc(100svh - 76px))}
+.hero .tx{align-self:center;padding:64px 20px 64px max(var(--g),calc((100vw - 1240px)/2));position:relative;z-index:2}.hello{font:400 clamp(21px,2vw,28px)/1.3 Libertinus,Georgia,serif;color:var(--lit);margin-bottom:22px}
+.arch{position:relative;background:url(img/arch.webp) 50% 0/cover}.arch::before{content:"";position:absolute;inset:0 60% 0 0;background:linear-gradient(90deg,#0b2b2c,transparent)}
+.bar1{background:var(--gold);color:var(--ink);padding:20px var(--g);text-align:center;font-size:clamp(17px,1.6vw,20px)}.bar1 p{margin:auto}
+@media(max-width:900px){.hero .in{grid-template-columns:1fr;min-height:0}.arch{height:92vw;max-height:540px;order:-1}.arch::before{inset:60% 0 0;background:linear-gradient(transparent,#0b2b2c)}.hero .tx{padding:20px var(--g) 64px}}
+/* logo */
+.iw{position:absolute;left:50%;top:54%;width:min(54%,380px);aspect-ratio:805/1000;transform:translate(-50%,-50%);filter:drop-shadow(0 20px 22px #0008)}
+@media(max-width:900px){.iw{width:min(50%,260px)}}
+.iw img{position:absolute;max-width:none}.iw::before{content:"";position:absolute;inset:-30%;background:radial-gradient(closest-side circle at 50% 55%,#ffe2a0cc,#e6b95a50 38%,#0000);opacity:0;animation:glow 2.2s ease-out 1s both}
+.iw .frame{animation:jolt .7s ease-out 1.02s both}
+.iw .tree{position:absolute;inset:0;animation:drop .75s cubic-bezier(.6,0,.95,.55) .3s both,drive 2.8s cubic-bezier(.35,0,.25,1) 1.05s forwards}
+.iw .scr{position:absolute;background:url(img/screw.webp) 0 0/1600% 100%;animation:turn .35s steps(16) 1.05s 8}
+.iw .crown{position:absolute;inset:0;transform-origin:51% 51%}.iw .leaf{transform-origin:var(--o);will-change:rotate}
+@keyframes drop{from{translate:0 -190%}to{translate:0 -16%}}
+@keyframes drive{from{translate:0 -16%}to{translate:0 0}}
+@keyframes turn{to{background-position:106.6667% 0}}
+@keyframes jolt{0%{translate:0 0}18%{translate:0 3%}40%{translate:0 -1.2%}65%{translate:0 .5%}to{translate:0 0}}
+@keyframes glow{0%{opacity:0;scale:.5}15%{opacity:1}to{opacity:0;scale:1.25}}
+/* case */
+.lab{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);margin-top:48px;align-items:center}
+.jaw{position:relative;aspect-ratio:var(--ar);transition:--a 1s cubic-bezier(.4,0,.2,1)}.jaw>img,.jaw svg{position:absolute;inset:0;width:100%;height:100%}.jaw .real{-webkit-mask:conic-gradient(from 270deg at 50% 106%,#000 calc(var(--a) - 2deg),#0000 calc(var(--a) + 2deg));mask:conic-gradient(from 270deg at 50% 106%,#000 calc(var(--a) - 2deg),#0000 calc(var(--a) + 2deg))}
+.t{cursor:pointer}.t image{opacity:0;transition:opacity .7s .25s}.t.at image{opacity:1}
+.file{background:#fff;color:var(--ink);border-radius:6px;overflow:hidden;box-shadow:0 30px 60px #0006}.fb{display:flex;justify-content:space-between;gap:12px;background:var(--mid);color:#fff;padding:14px 24px;font-size:14px}
+.body{padding:26px 24px 24px;min-height:404px}.body h3{margin-bottom:14px}.body p{font-size:16px}#ct{font-size:15px;color:var(--mid);font-weight:600;margin-bottom:8px}
+.own{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;margin:20px 0;font-size:15px}.own dt{color:var(--soft)}.own dd{margin:0;font-weight:550}
+.body ul{display:flex;flex-wrap:wrap;gap:8px}.body li{background:#eaf1ef;color:#184747;padding:6px 12px;font-size:14px;border-radius:3px}
+.st{display:flex;gap:12px;padding:0 24px 24px}.st button{flex:1;min-height:48px;font:550 15px InterV,Arial,sans-serif;border:1px solid var(--mid);background:#fff;color:var(--mid);border-radius:2px;cursor:pointer}.st button+button{background:var(--mid);color:#fff}.st button:disabled{opacity:.35;cursor:default}.note{margin-top:26px;font-size:14px;color:#a9bbb5}
+@media(max-width:900px){.lab{grid-template-columns:1fr}.body{min-height:430px}}
+/* parts */
+.shift{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px);margin-top:48px}.shift .n{font:400 clamp(68px,9vw,128px)/.95 Libertinus,Georgia,serif;color:var(--mid);max-width:none}.shift p+p{margin-top:14px}.shift small{display:block;margin-top:10px;font-size:14px;color:var(--soft)}
+.con{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px clamp(40px,7vw,110px);padding:44px 0;border-top:1px solid #cdbf9f}.con .q{font:400 clamp(27px,3.1vw,41px)/1.14 Libertinus,Georgia,serif;text-wrap:balance}.con h3{font-size:25px;margin-bottom:10px}
+.beyond{text-align:center}.beyond p{margin:18px auto 0}
+.doc{padding-bottom:0}.doc .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(32px,6vw,100px);align-items:end}.doc .in>img{width:100%;max-width:470px;margin:0 auto}.doc .bio{padding-bottom:clamp(72px,10vw,136px)}
+.pil{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(40px,7vw,110px)}.pil div{padding:36px 0;border-top:1px solid #cdbf9f}.pil p{margin-top:12px}
+.lst li{padding:15px 0;border-top:1px solid #0002}.tealb .lst li,.night .lst li{border-color:#fff3}.lst{margin-top:26px}
+.fig{margin:0;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:var(--teal);color:var(--cream)}.fig img{width:100%;height:100%;object-fit:cover;max-height:540px}.fig figcaption{align-self:center;padding:clamp(28px,4vw,60px)}.fig p{margin-top:18px;color:#dfe6e2}
+.steps ol{list-style:none;counter-reset:s;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px}.steps li{counter-increment:s}.steps li::before{content:counter(s);display:block;font:400 76px/1 Libertinus,Georgia,serif;color:#a88546;margin-bottom:16px}.steps li p{margin-top:12px;font-size:16px}
+.ppl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:52px}.ppl figure{margin:0;grid-column:span 2}.ppl figure:nth-child(-n+2){grid-column:span 3}.pr{display:grid;grid-template-columns:1fr 1fr;gap:3px}.pr img{width:100%;aspect-ratio:3/4;object-fit:cover}.ppl figcaption{display:grid;grid-template-columns:1fr 1fr;gap:3px;font-size:15px;color:var(--soft);padding-top:10px}
+.txt p+p{margin-top:20px}.txt h2{margin-bottom:28px}video{width:100%;display:block;aspect-ratio:16/9;background:#fff;border:1px solid #ddd6cb}summary{cursor:pointer;min-height:44px;font-weight:550;color:var(--mid)}
+.cta{position:relative;background:#6b4a22 url(img/brass.webp) 60% 40%/cover;color:#fff}.cta::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#160e08f0,#160e08b8 55%,#160e0826)}.cta .in{position:relative}.cta p{margin-top:20px;font-size:19px}
+.mail{font:400 clamp(24px,3.6vw,44px)/1.2 Libertinus,Georgia,serif;overflow-wrap:anywhere}
+@media(max-width:900px){.shift,.con,.pil,.fig,.doc .in{grid-template-columns:1fr}.steps ol{grid-template-columns:1fr 1fr}.ppl figure,.ppl figure:nth-child(-n+2){grid-column:1/-1}.doc .in>img{order:2;max-width:380px}.doc .bio{padding-bottom:20px}}@media(max-width:520px){.steps ol{grid-template-columns:1fr}}
+footer{background:var(--night);color:#b9c8c3;padding:44px var(--g);font-size:15px;border-top:1px solid #ffffff24}footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 40px}footer nav{display:flex;flex-wrap:wrap;gap:12px 28px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:1100px){.g4{grid-template-columns:1fr 1fr}}@media(max-width:560px){.g4{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="in"><a class="lg" href="index.html"><img src="img/emblem.webp" alt="" width="640" height="795"><span>IMPLANTED WISDOM</span></a><nav aria-label="Main"><a data-n="home" class="" href="index.html">Home</a><a data-n="system" class="" href="the-system.html">The System</a><a data-n="training" class="" href="training-tech.html">Training &amp; Tech</a><a href="https://portal.implantedwisdom.com/">Log In</a><a data-n="partner" class="pw now" href="partner.html">Partner With Us</a></nav></div></header><main><section class="top"><div class="in"><h1>Let’s build your full-arch program.</h1><p>One surgeon or a group, it starts the same way: a focused conversation about your goals and how IW would deploy in your practice.</p></div></section>
+<section class="steps cream"><div class="in"><p class="kick">The Path to Partnership</p><h2>Four steps, no guesswork.</h2><ol><li><h3>Introduction Call</h3><p>30 minutes on your practice, your full-arch goals, and fit. No obligation.</p></li><li><h3>Program Design</h3><p>We map the system to your practice — scope and timeline.</p></li><li><h3>Onboarding</h3><p>We stand up the protocol, technology, marketing, and CRM before your first cases.</p></li><li><h3>Launch &amp; Scale</h3><p>First cases run with mentorship in the room, then the program scales.</p></li></ol></div></section>
+<section><div class="in"><p class="kick">Who This Is For</p><div class="two" style="align-items:end"><h2>From private practice to enterprise.</h2><p class="lead">A boutique consultancy for the oral healthcare specialist — at any size.</p></div><div class="g3"><div><h3>Private &amp; Small Practices</h3><p>Add or sharpen full-arch without building the infrastructure from scratch.</p></div><div><h3>Multi-Surgeon Groups</h3><p>Standardize full-arch across surgeons — one protocol, one standard.</p></div><div><h3>Enterprise &amp; Growth-Minded Owners</h3><p>A defensible, repeatable program built to last and scale.</p></div></div></div></section>
+<section class="tealb" id="book"><div class="in"><p class="kick">Start Here</p><h2>Request an introduction call.</h2><p class="lead" style="margin:20px 0 28px">Tell us about your practice and we’ll follow up to schedule.</p><a class="mail" href="mailto:skylar@implantedwisdom.com?subject=Introduction%20call">skylar@implantedwisdom.com</a></div></section>
+<section class="cta"><div class="in"><p class="kick" style="color:var(--lit);margin:0 0 8px">An Authentic, Long-Term Partnership</p><h2>We win when you win.</h2><p>A genuine, long-term partnership built on mutual learning — we grow as your program grows.</p></div></section></main><footer><div class="in"><span>© 2026 Implanted Wisdom</span><nav aria-label="Footer"><a href="the-system.html">The System</a><a href="training-tech.html">Training &amp; Tech</a><a href="partner.html">Partner With Us</a><a href="https://portal.implantedwisdom.com/">Partner Login</a></nav></div></footer><script>
+/* Wind: gusts cross the tree left to right; each leaf is a damped spring on its stem. */
+{const L=[...document.querySelectorAll('.leaf')].map((e,i)=>{const[x,y,p]=e.dataset.v.split(',').map(Number),f=.62+(i*37%13)/13*.42;return{e,x,y,p,i,w:f*6.283,z:.13+(i*7%5)*.015,a:0,v:0}}),C=document.querySelector('.crown');
+if(C){const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,n=t=>(Math.sin(t)+Math.sin(t*1.618+1.3)+Math.sin(t*.531+4.1)+.6*Math.sin(t*2.77+2.2))/3.6;
+let T=0,last=0,hit=calm,ca=0,cv=0;
+const step=dt=>{T+=dt;if(!hit&&T>1.05){hit=true;cv=5;for(const l of L)l.v+=(l.x>=0?1:-1)*(70+l.i*9%40)}
+const env=Math.max(0,.55+.6*n(T*.42+2)),g=p=>n(T*1.15-p*1.9)*env;
+ca+=cv*dt;cv+=(-30*ca-1.6*cv+30*1.1*g(.5))*dt;
+for(const l of L){const W=g(l.p),U=.55*n(T*2.3-l.p*2.4+l.i*1.7)*env,q=(-l.y*W+l.x*U)*15+1.6*n(T*5.1+l.i*2.9)*env;l.v+=(l.w*l.w*(q-l.a)-2*l.z*l.w*l.v)*dt;l.a+=l.v*dt}};
+const draw=now=>{let d=last?Math.min(.05,(now-last)/1000):0;last=now;while(d>0){step(Math.min(d,.008));d-=.008}
+C.style.rotate=ca.toFixed(3)+'deg';for(const l of L)l.e.style.rotate=l.a.toFixed(2)+'deg';requestAnimationFrame(draw)};requestAnimationFrame(draw)}}
+{const h=new Date().getHours(),q=document.getElementById('hi');if(q)q.textContent=h<12?'Good morning':h<18?'Good afternoon':'Good evening'}
+if(document.getElementById('jaw')){const S=[
+["Records","Everything in one place","Your team uploads the scans, photos and X-rays into one case file. The portal shows what’s still missing.","Your team","Case work-up",["CBCT","Intraoral scans","Photos","Documents"]],
+["Case work-up","Read the patient first","The surgeon studies bone, space, smile line and health history, and decides what this patient needs.","You, with Implanted Wisdom","Design",["Esthetic work-up","Arch and restoration type","Case notes"]],
+["Design","The teeth come before the surgery","A designer builds the planned teeth from the records, so the surgery is planned toward the result.","Case designer","Your review",["Pre-surgical wax-up","Design messages"]],
+["Surgeon approval","Nothing moves until you approve","You review the design in the portal, ask for changes, and sign off. The final call on every case stays with the operating surgeon.","You","Surgery date confirmed",["Design preview","Surgeon notes","Approval"]],
+["Surgery day","A plan the whole room knows","Implants are placed, positions are captured with photogrammetry, and the provisional is made to fit. In early cases, we’re there with you.","You and your team","Healing and review",["Surgery-day scans","Photogrammetry","Surgery-day checklist"]],
+["Final teeth","Checked before it’s finished","Once the patient has healed, bite, shape and shade are checked in the temporary teeth before the final bridge is made.","You, the designer and the lab","Delivery",["Temporary bridge checklist","Final design","Patient sign-off"]],
+["Follow-up","A clear hand-off","The patient knows how to care for the teeth, and the referring dentist knows who does what from here.","Your team and the referring dentist","Regular maintenance",["Hygiene instructions","Referring dentist update"]]];
+const ANG=[37.8, 57.5, 78.0, 101.9, 122.4, 142.1, 200],$=i=>document.getElementById(i),T=[...document.querySelectorAll('.t')];let k=3;
+const go=n=>{k=Math.max(0,Math.min(6,n));const s=S[k];$('ct').textContent=`Stage ${k+1} of 7: ${s[0]}`;$('hl').textContent=s[1];$('tx').textContent=s[2];$('ow').textContent=s[3];$('nx').textContent=s[4];$('fl').replaceChildren(...s[5].map(x=>Object.assign(document.createElement('li'),{textContent:x})));$('jaw').style.setProperty('--a',ANG[k]+'deg');T.forEach(t=>t.classList.toggle('at',+t.dataset.s===k));$('pv').disabled=k===0;$('nt').disabled=k===6};
+T.forEach(t=>t.addEventListener('click',()=>go(+t.dataset.s)));$('pv').onclick=()=>go(k-1);$('nt').onclick=()=>go(k+1);go(3)}
+</script></body></html>

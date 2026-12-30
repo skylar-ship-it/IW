@@ -1,656 +1,105 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Implanted Wisdom — A Surgeon-Led Boutique Consultancy</title>
-<meta name="description" content="Implanted Wisdom — a surgeon-led boutique consultancy for full-arch programs. We listened to your concerns and built the roadmap to answer each one.">
-<meta property="og:title" content="Implanted Wisdom — A Surgeon-Led Boutique Consultancy">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://implantedwisdomcollective.com/og-image.png">
-<meta property="og:url" content="https://implantedwisdomcollective.com/">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<html lang="en"><head><meta charset="utf-8"><title>Implanted Wisdom — A Surgeon-Led Boutique Consultancy</title>
+<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Implanted Wisdom — a surgeon-led boutique consultancy for full-arch programs. We listened to your concerns and built the roadmap to answer each one."><meta property="og:title" content="Implanted Wisdom — A Surgeon-Led Boutique Consultancy"><meta property="og:description" content="Implanted Wisdom — a surgeon-led boutique consultancy for full-arch programs. We listened to your concerns and built the roadmap to answer each one."><meta property="og:type" content="website"><meta property="og:image" content="https://implantedwisdomcollective.com/og-image.png"><meta property="og:url" content="https://implantedwisdomcollective.com/">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-/* ============================================================
-   IMPLANTED WISDOM — HOME (white redesign · final)
-   Hero → The Shift → Roadmap → Founder → CTA → Footer
-   ============================================================ */
-
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;0,700;1,300;1,500;1,600&family=Jost:wght@300;400;500;600&family=Courier+Prime:wght@400;700&display=swap');
-
-:root{
-  --ink:#1E1612;
-  --espresso:#2D241F;
-  --gold:#C9A96E;
-  --gold-soft:#d9c099;
-  --gold-deep:#a8874e;
-  --grey:#847e76;
-  --grey-deep:#6e6862;
-  --grey-light:rgba(242,238,231,.65);
-  --teal:#245C5C;
-  --teal-deep:#1c4a4a;
-  --cream:#F7F2EC;
-  --white:#FFFFFF;
-  --paper:#FCFAF7;
-  --ink-70:rgba(30,22,18,.9);
-  --ink-50:rgba(30,22,18,.6);
-  --cream-70:rgba(247,242,236,.96);
-  --hairline:rgba(201,169,110,.30);
-  --clay:#b06a52;
-
-  --display:'Cormorant Garamond', Georgia, serif;
-  --body:'Jost', system-ui, sans-serif;
-  --mono:'Courier Prime', monospace;
-
-  --maxw:1180px;
-  --ease:cubic-bezier(.22,.68,.24,1);
-}
-
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-[id]{scroll-margin-top:110px}
-body{
-  font-family:var(--body);font-weight:300;font-size:16px;line-height:1.75;
-  color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased;overflow-x:hidden;
-}
-img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-
-h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;letter-spacing:.005em}
-h1{font-size:clamp(3rem,8vw,6rem);font-weight:300}
-h2{font-size:clamp(2.1rem,4.4vw,3.4rem)}
-h3{font-size:clamp(1.4rem,2.4vw,1.9rem)}
-.italic-gold{font-style:italic;color:var(--grey);font-weight:300}
-.label{font-family:var(--body);font-weight:500;text-transform:uppercase;
-  letter-spacing:.2em;font-size:0.82rem;color:var(--grey)}
-.label.teal{color:var(--teal)}
-.mono{font-family:var(--mono);letter-spacing:.02em}
-.lead{font-size:1.12rem;line-height:1.8;color:var(--ink-70);max-width:62ch}
-.tm{font-size:.62em;vertical-align:.55em;font-family:var(--body);font-weight:500}
-
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
-section{padding:104px 0}
-.section-dark{background:var(--espresso);color:var(--cream)}
-.section-dark .lead{color:var(--cream-70)}
-.section-dark .label{color:var(--grey-light)}
-.eyebrow{margin-bottom:18px}
-.center{text-align:center}
-.center .lead{margin-left:auto;margin-right:auto}
-.narrow{max-width:800px}
-
-/* ---------- scroll reveals ---------- */
-.rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.rv.in{opacity:1;transform:none}
-.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.18s}.rv.d3{transition-delay:.28s}
-@media (prefers-reduced-motion: reduce){.rv{opacity:1;transform:none;transition:none}}
-
-/* ---------- Header / Nav — floating frosted pill ---------- */
-.site-header{position:absolute;top:0;left:0;right:0;z-index:50;background:transparent;pointer-events:none}
-.nav{display:flex;align-items:center;justify-content:space-between;
-  height:auto;max-width:none;margin:0;padding:16px 26px;position:relative}
-.brand{display:flex;align-items:center;gap:12px;color:var(--ink);pointer-events:auto}
-.brand .brand-logo{height:56px;width:auto;display:block;object-fit:contain}
-.brand .wordmark{line-height:1.05}
-.brand .wordmark .name{font-family:var(--display);font-weight:600;font-size:1.35rem;color:var(--ink)}
-.pillnav{pointer-events:auto;position:fixed;left:50%;top:20px;transform:translateX(-50%);z-index:60;
-  display:flex;align-items:center;gap:34px;
-  background:rgba(250,248,244,.5);backdrop-filter:blur(16px) saturate(1.2);
-  -webkit-backdrop-filter:blur(16px) saturate(1.2);
-  border-radius:999px;padding:17px 38px;border:0;
-  box-shadow:0 14px 44px -22px rgba(30,22,18,.22)}
-.pillnav a{font-family:var(--body);font-weight:500;font-size:.97rem;letter-spacing:.01em;
-  color:var(--ink);transition:color .2s;white-space:nowrap}
-.pillnav a:hover,.pillnav a.active{color:var(--grey-deep)}
-.navright{display:flex;align-items:center;gap:10px;pointer-events:auto}
-.nav-cta{font-family:var(--body);font-weight:500;font-size:.92rem;letter-spacing:.04em;
-  background:var(--gold);color:var(--ink);padding:14px 26px;border-radius:999px;transition:all .25s;white-space:nowrap}
-.nav-cta:hover{background:var(--gold-soft);transform:translateY(-1px)}
-.nav-toggle{display:none;pointer-events:auto;background:rgba(250,248,244,.6);
-  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-  border:1px solid rgba(255,255,255,.55);border-radius:999px;width:48px;height:48px;
-  color:var(--ink);font-size:1.4rem;cursor:pointer;box-shadow:0 10px 30px -16px rgba(30,22,18,.3)}
-
-/* ---------- intro veil — espresso welcome, Enter to continue ---------- */
-#introVeil{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;align-items:center;
-  justify-content:center;text-align:center;padding:40px 26px;visibility:hidden;opacity:1;
-  background:linear-gradient(160deg,var(--espresso) 0%,#241c17 55%,var(--ink) 100%);
-  transition:opacity .9s var(--ease),visibility 0s .9s}
-#introVeil.show{visibility:visible}
-#introVeil.leave{opacity:0}
-#introVeil .iv-logo{width:min(360px,64vw);opacity:0;transform:translateY(-24px) scale(.96);
-  transition:opacity .9s var(--ease),transform .9s var(--ease)}
-#introVeil .iv-greet{margin-top:38px;font-family:var(--display);font-weight:500;color:var(--cream);
-  font-size:clamp(2rem,5.4vw,3.6rem);line-height:1.15;opacity:0;transform:translateY(18px);
-  transition:opacity .9s var(--ease) .25s,transform .9s var(--ease) .25s}
-#introVeil .iv-greet em{font-style:italic;color:var(--gold-soft);font-weight:400}
-#introVeil .iv-enter{margin-top:46px;display:inline-flex;align-items:center;gap:12px;cursor:pointer;
-  font-family:var(--body);font-weight:500;letter-spacing:.24em;text-transform:uppercase;font-size:.84rem;
-  background:var(--gold);color:var(--ink);border:0;border-radius:999px;padding:18px 44px;
-  opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease) .55s,transform .9s var(--ease) .55s,background .25s}
-#introVeil .iv-enter:hover{background:var(--gold-soft)}
-#introVeil .iv-enter .ar{transition:transform .25s}
-#introVeil .iv-enter:hover .ar{transform:translateX(5px)}
-#introVeil.show .iv-logo{opacity:1;transform:none}
-#introVeil.show .iv-greet{opacity:1;transform:none}
-#introVeil.show .iv-enter{opacity:1;transform:none}
-@media (prefers-reduced-motion: reduce){#introVeil,#introVeil .iv-logo,#introVeil .iv-greet,#introVeil .iv-enter{transition:none}}
-
-/* ---------- Buttons ---------- */
-.btn{display:inline-block;font-family:var(--body);font-weight:500;text-transform:uppercase;
-  letter-spacing:.14em;font-size:0.88rem;padding:16px 34px;border-radius:999px;cursor:pointer;
-  transition:all .25s;border:1px solid transparent}
-.btn-gold{background:var(--gold);color:var(--ink)}
-.btn-gold:hover{background:var(--gold-soft);transform:translateY(-2px)}
-.btn-outline{border-color:var(--gold);color:var(--gold);background:transparent}
-.btn-outline:hover{background:var(--gold);color:var(--ink)}
-.btn-outline-ink{border-color:var(--ink);color:var(--ink);background:transparent}
-.btn-outline-ink:hover{background:var(--ink);color:var(--cream)}
-.btn-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:34px}
-.center .btn-row{justify-content:center}
-.btn-row.center{justify-content:center}
-
-/* ---------- Hero — minimal, big black headline ---------- */
-.hero{position:relative;background:var(--white);color:var(--ink);
-  padding:190px 0 110px;overflow:visible}
-.hero .wrap{position:relative;z-index:2;max-width:1100px}
-.hero h1{margin:0;color:#000;font-weight:700;-webkit-text-stroke:1px #000;
-  font-size:clamp(3rem,9vw,6.8rem);line-height:1.04;letter-spacing:-.005em}
-.scroll-cue{position:relative;z-index:2;margin-top:58px;font-family:var(--mono);
-  letter-spacing:.34em;text-transform:uppercase;font-size:0.72rem;color:var(--grey);
-  display:flex;flex-direction:column;align-items:center;gap:12px}
-.scroll-cue .sc-label{animation:scPulse 2.4s ease-in-out infinite}
-@keyframes scPulse{0%,100%{opacity:.45}50%{opacity:1}}
-.scroll-cue .sc-line{position:relative;width:2px;height:110px;border-radius:2px;overflow:hidden;
-  background:linear-gradient(var(--gold),rgba(201,169,110,0))}
-.scroll-cue .sc-dot{position:absolute;left:50%;top:-6px;width:6px;height:6px;border-radius:50%;
-  transform:translateX(-50%);background:var(--gold);box-shadow:0 0 12px 2px rgba(201,169,110,.9);
-  animation:scDrop 2.1s cubic-bezier(.6,0,.4,1) infinite}
-@keyframes scDrop{0%{top:-6px;opacity:0}18%{opacity:1}82%{opacity:1}100%{top:110px;opacity:0}}
-.scroll-cue .sc-arrows{display:flex;flex-direction:column;align-items:center;margin-top:14px}
-.scroll-cue .sc-arrows i{width:13px;height:13px;margin-top:-5px;transform:rotate(45deg);
-  border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);opacity:0;
-  animation:scChev 1.9s ease-in-out infinite}
-.scroll-cue .sc-arrows i:nth-child(1){animation-delay:0s}
-.scroll-cue .sc-arrows i:nth-child(2){animation-delay:.16s}
-.scroll-cue .sc-arrows i:nth-child(3){animation-delay:.32s}
-@keyframes scChev{0%{opacity:0;transform:translateY(-5px) rotate(45deg)}
-  40%{opacity:1}100%{opacity:0;transform:translateY(6px) rotate(45deg)}}
-@media(prefers-reduced-motion:reduce){.scroll-cue *{animation:none}}
-
-/* ---------- The Shift — sphere & track viz (dark panel on white) ---------- */
-.shift-section{background:var(--paper);border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
-.dtc-viz{max-width:960px;margin:0 auto;background:linear-gradient(150deg,var(--espresso) 0%,#241c17 55%,var(--ink) 100%);
-  border:1px solid var(--hairline);border-radius:24px;padding:20px clamp(12px,3vw,30px);
-  box-shadow:0 50px 100px -40px rgba(30,22,18,.5)}
-.shift-stage{width:100%}
-.shift-stage svg{width:100%;height:auto;display:block;overflow:visible}
-.st-track{fill:none;stroke:url(#stTrack);stroke-width:9;stroke-linecap:round}
-.st-eyebrow{opacity:0;font-size:21px}
-@media(max-width:600px){.st-eyebrow{font-size:27px;letter-spacing:1.5px}}
-.st-stat{opacity:0;transition:opacity .35s ease;pointer-events:none}
-@media (hover:hover) and (pointer:fine){
-  #txtGold,#txtRed{cursor:pointer}
-  #txtGold:hover .st-stat,#txtRed:hover .st-stat{opacity:1}
-}
-.st-chev{opacity:.12;animation:stFlash 1.5s ease-in-out infinite}
-@keyframes stFlash{0%,100%{opacity:.12}45%{opacity:1}}
-
-/* ---------- The Roadmap ---------- */
-.roadmap-section{background:#FFFFFF;min-height:200vh;overflow-x:hidden;padding:0}
-.roadmap-header{position:sticky;top:0;z-index:10;background:#2D241F;border-bottom:1px solid rgba(201,169,110,.2);padding:3rem 1.5rem}
-.roadmap-header-content{max-width:1280px;margin:0 auto}
-.roadmap-header-label{color:#F7F2EC;text-align:center;font-family:'Jost',sans-serif;font-weight:500;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:1rem}
-.roadmap-header-title{color:#C9A96E;text-align:center;font-family:'Cormorant Garamond',serif;font-weight:300;font-style:italic;font-size:3rem;line-height:1.1}
-.roadmap-container{max-width:1280px;margin:0 auto;padding:5rem 1.5rem;position:relative}
-.roadmap-progress-line-bg{position:absolute;left:50%;top:0;bottom:0;width:2px;transform:translateX(-50%);background:rgba(201,169,110,.2);border-radius:9999px}
-.roadmap-progress-line-fill{position:absolute;left:50%;top:0;width:2px;transform:translateX(-50%);background:#C9A96E;border-radius:9999px;transform-origin:top;transition:height .1s ease-out;height:0}
-.roadmap-milestones{position:relative}
-.roadmap-milestone{display:flex;align-items:center;gap:2rem;margin-bottom:8rem;opacity:0;transform:translateX(-100px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
-.roadmap-milestone.visible{opacity:1;transform:translateX(0)}
-.roadmap-milestone.right{flex-direction:row-reverse;transform:translateX(100px)}
-.roadmap-milestone.right.visible{transform:translateX(0)}
-.roadmap-card{width:41.666%;background:#F7F2EC;border:1px solid rgba(201,169,110,.3);border-radius:2px;padding:2rem;box-shadow:0 10px 15px -3px rgba(0,0,0,.1);transition:transform .3s ease,box-shadow .3s ease;position:relative}
-.roadmap-card:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 20px 25px -5px rgba(0,0,0,.15)}
-.roadmap-concern-text{color:#1E1612;font-family:'Cormorant Garamond',serif;font-weight:600;font-style:italic;font-size:2.25rem;line-height:1.3}
-.roadmap-action-heading{color:#C9A96E;font-family:'Jost',sans-serif;font-weight:500;font-size:11px;letter-spacing:.18em;margin-bottom:1.25rem;display:block}
-.roadmap-pillar-title{color:#1E1612;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.5rem;margin-bottom:1rem}
-.roadmap-description{color:#2D241F;font-family:'Jost',sans-serif;font-weight:300;font-size:15px;line-height:1.75}
-.roadmap-icon-wrapper{position:relative;z-index:10;flex-shrink:0}
-.roadmap-icon-circle{width:4rem;height:4rem;border-radius:50%;background:#245C5C;display:flex;align-items:center;justify-content:center;color:#F7F2EC;box-shadow:0 10px 15px -3px rgba(0,0,0,.2);border:2px solid rgba(201,169,110,.5);transition:transform .5s ease;opacity:0;transform:scale(0) rotate(-180deg)}
-.roadmap-icon-circle.visible{opacity:1;transform:scale(1) rotate(0deg)}
-.roadmap-icon-circle:hover{transform:scale(1.15) rotate(360deg)}
-.roadmap-icon-pulse{position:absolute;inset:0;border-radius:50%;background:#C9A96E;z-index:-1;animation:roadmap-pulse 3s ease-in-out infinite}
-@keyframes roadmap-pulse{0%,100%{transform:scale(1);opacity:.3}50%{transform:scale(1.4);opacity:0}}
-.roadmap-icon{width:24px;height:24px;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none}
-.roadmap-end-message{text-align:center;margin-top:8rem;position:relative;z-index:10;opacity:0;transform:translateY(50px);transition:opacity 1s ease,transform 1s ease}
-.roadmap-end-message.visible{opacity:1;transform:translateY(0)}
-.roadmap-end-border{display:inline-block;border:2px solid #C9A96E;border-radius:2px;padding:4px}
-.roadmap-end-content{background:#F7F2EC;border-radius:2px;padding:2.5rem 3rem}
-.roadmap-end-title{color:#1E1612;font-family:'Cormorant Garamond',serif;font-weight:300;font-style:italic;font-size:2.25rem;margin-bottom:.75rem}
-.roadmap-end-text{color:#2D241F;font-family:'Jost',sans-serif;font-weight:300;font-size:15px;line-height:1.75}
-@media (max-width:768px){
-  .roadmap-milestone{flex-direction:column !important;gap:1rem}
-  .roadmap-card{width:100%}
-  .roadmap-header-title{font-size:2rem}
-  .roadmap-concern-text{font-size:1.5rem}
-}
-@media (prefers-reduced-motion: reduce){
-  .roadmap-milestone,.roadmap-icon-circle,.roadmap-end-message{opacity:1;transform:none;transition:none}
-  .roadmap-icon-pulse{animation:none;opacity:0}
-}
-
-/* ---------- orbs (CTA band ambience) ---------- */
-.orbs{position:relative;overflow:hidden}
-.orbs-bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.orb{position:absolute;border-radius:50%;filter:blur(24px);opacity:.35;
-  background:radial-gradient(circle at 35% 35%, rgba(201,169,110,.4), rgba(201,169,110,0) 70%);
-  animation:orbDrift 26s ease-in-out infinite}
-.orb.o1{width:360px;height:360px;left:-4%;top:8%;animation-duration:30s}
-.orb.o2{width:280px;height:280px;right:2%;top:22%;animation-duration:34s;animation-delay:-6s}
-.orb.o3{width:420px;height:420px;left:10%;bottom:6%;animation-duration:38s;animation-delay:-12s}
-.orb.o4{width:240px;height:240px;right:12%;bottom:18%;animation-duration:28s;animation-delay:-3s}
-.orb.o5{width:200px;height:200px;left:44%;top:44%;animation-duration:32s;animation-delay:-9s;opacity:.25}
-@keyframes orbDrift{
-  0%{transform:translate(0,0) scale(1)}
-  33%{transform:translate(40px,-50px) scale(1.12)}
-  66%{transform:translate(-30px,30px) scale(.94)}
-  100%{transform:translate(0,0) scale(1)}
-}
-.orb.teal{background:radial-gradient(circle at 35% 35%, rgba(15,48,48,.9), rgba(15,48,48,0) 70%);opacity:.6}
-@media(prefers-reduced-motion:reduce){.orb{animation:none}}
-
-/* ---------- CTA band ---------- */
-.cta-band{background:var(--teal);color:var(--cream);text-align:center;position:relative;overflow:hidden}
-.cta-band h2{color:var(--cream)}
-.cta-band .lead{margin:18px auto 0;color:var(--cream-70)}
-.cta-band .label{color:var(--grey-light)}
-
-/* ---------- Footer ---------- */
-.site-footer{background:var(--ink);color:var(--cream-70);padding:64px 0 30px;font-size:.9rem}
-.footer-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;padding-bottom:40px;
-  border-bottom:1px solid rgba(201,169,110,.18)}
-.footer-grid h4{font-family:var(--body);font-weight:500;text-transform:uppercase;letter-spacing:.14em;
-  font-size:0.83rem;color:var(--grey-light);margin-bottom:16px}
-.footer-grid a{display:block;color:var(--cream-70);margin-bottom:9px;transition:color .2s}
-.footer-grid a:hover{color:var(--cream)}
-.footer-logo{height:54px;width:auto;display:block;margin-bottom:16px;object-fit:contain}
-.footer-brand .name{font-family:var(--display);font-size:1.5rem;color:var(--cream)}
-.footer-brand p{margin-top:16px;max-width:34ch;font-size:1.01rem}
-.footer-legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
-  padding-top:24px;font-family:var(--mono);font-size:0.83rem;letter-spacing:.04em;color:rgba(247,242,236,.8)}
-
-/* ---------- Responsive ---------- */
-@media(max-width:880px){
-  .brand .brand-logo{height:44px}
-  .brand .wordmark .name{font-size:1.1rem}
-  .pillnav{display:none}
-  .pillnav.open{display:flex;flex-direction:column;gap:4px;position:fixed;left:16px;right:16px;top:78px;
-    transform:none;border-radius:24px;padding:18px 24px;align-items:stretch;
-    background:rgba(250,248,244,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
-  .pillnav.open a{padding:12px 4px;font-size:1.05rem;border-bottom:1px solid rgba(201,169,110,.18)}
-  .pillnav.open a:last-child{border-bottom:0}
-  .nav-cta{display:none}
-  .nav-toggle{display:block;position:fixed;top:16px;right:16px;z-index:60}
-  .footer-grid{grid-template-columns:1fr}
-  section{padding:64px 0}
-  .hero{padding:130px 0 80px}
-}
-</style>
-<noscript><style>
-  .roadmap-milestone,.roadmap-icon-circle,.roadmap-end-message,.rv{opacity:1 !important;transform:none !important}
-</style></noscript>
-</head>
-<body>
-
-<!-- ============ INTRO VEIL ============ -->
-<div id="introVeil" aria-hidden="true">
-  <img class="iv-logo" src="https://raw.githubusercontent.com/skylar-ship-it/IW/main/logo3D.png" alt="">
-  <div class="iv-greet" id="ivGreet">Good evening,<br><em>welcome to Implanted Wisdom.</em></div>
-  <button class="iv-enter" id="ivEnter" type="button">Enter <span class="ar">&rarr;</span></button>
-</div>
-<script>
-(function(){
-  var veil=document.getElementById('introVeil'); if(!veil) return;
-  var KEY='iw_home_last_visit', HOUR=3600000, now=Date.now(), last=0;
-  try{ last=parseInt(localStorage.getItem(KEY)||'0',10)||0; }catch(e){}
-  try{ localStorage.setItem(KEY, String(now)); }catch(e){}
-  if(last && (now-last) < HOUR){ veil.parentNode.removeChild(veil); return; }
-  var h=new Date().getHours();
-  var g = h<12 ? 'Good morning,' : (h<17 ? 'Good afternoon,' : 'Good evening,');
-  document.getElementById('ivGreet').innerHTML = g + '<br><em>welcome to Implanted Wisdom.</em>';
-  document.documentElement.style.overflow='hidden';
-  veil.classList.add('show');
-  function leave(){
-    if(!veil.parentNode) return;
-    veil.classList.add('leave');
-    document.documentElement.style.overflow='';
-    setTimeout(function(){ if(veil.parentNode) veil.parentNode.removeChild(veil); }, 1000);
-  }
-  var btn=document.getElementById('ivEnter');
-  if(btn) btn.addEventListener('click', leave);
-})();
-</script>
-
-<!-- ============ HEADER ============ -->
-<header class="site-header">
-  <nav class="nav">
-    <a class="brand" href="index.html">
-      <img class="brand-logo" src="https://raw.githubusercontent.com/skylar-ship-it/IW/main/logo3D.png" alt="Implanted Wisdom logo">
-      <span class="wordmark">
-        <span class="name">Implanted Wisdom</span>
-      </span>
-    </a>
-    <div class="pillnav" id="pillnav">
-      <a href="index.html" class="active">Home</a>
-      <a href="the-system.html">The System</a>
-      <a href="training-tech.html">Training &amp; Tech</a>
-      <a href="https://portal.implantedwisdom.com/">Log In</a>
-    </div>
-    <div class="navright">
-      <a href="partner.html" class="nav-cta">Partner With Us</a>
-      <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('pillnav').classList.toggle('open')">≡</button>
-    </div>
-  </nav>
-</header>
-
-<!-- ============ HERO (minimal — white) ============ -->
-<section class="hero center">
-  <div class="wrap">
-    <h1 class="rv in">A Surgeon-Led<br>Boutique Consultancy</h1>
-  </div>
-  <div class="scroll-cue">
-    <span class="sc-label">Scroll</span>
-    <span class="sc-line"><span class="sc-dot"></span></span>
-    <span class="sc-arrows"><i></i><i></i><i></i></span>
-  </div>
-</section>
-
-<!-- ============ THE SHIFT — EVERYONE IS GOING DTC ============ -->
-<section class="shift-section center">
-  <div class="wrap narrow">
-    <p class="label teal eyebrow rv" style="font-size:1rem">The Shift</p>
-  </div>
-  <div class="wrap">
-    <div class="dtc-viz rv d1">
-      <div class="shift-stage" id="shiftStage">
-        <svg viewBox="0 0 900 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A single ball rolls from a fallen standard of care up to specialists leading full-arch">
-          <defs>
-            <linearGradient id="stTrack" gradientUnits="userSpaceOnUse" x1="120" y1="312" x2="780" y2="92">
-              <stop offset="0" stop-color="#E7594C" stop-opacity=".5"></stop>
-              <stop offset="0.5" stop-color="#C9A96E" stop-opacity=".3"></stop>
-              <stop offset="1" stop-color="#C9A96E" stop-opacity=".6"></stop>
-            </linearGradient>
-            <radialGradient id="gGold" cx="34%" cy="30%" r="78%">
-              <stop offset="0" stop-color="#F8ECCF"></stop><stop offset="0.45" stop-color="#D4B577"></stop><stop offset="1" stop-color="#8A6733"></stop>
-            </radialGradient>
-            <radialGradient id="gRed" cx="34%" cy="30%" r="78%">
-              <stop offset="0" stop-color="#F6C3BB"></stop><stop offset="0.5" stop-color="#E7594C"></stop><stop offset="1" stop-color="#8A241B"></stop>
-            </radialGradient>
-            <filter id="stShadow" x="-60%" y="-60%" width="220%" height="220%">
-              <feGaussianBlur in="SourceGraphic" stdDeviation="4"></feGaussianBlur>
-            </filter>
-          </defs>
-
-          <path id="stPath" class="st-track" d="M120 312 L 780 92"></path>
-
-          <g fill="none" stroke="#E7594C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-            <path class="st-chev" style="animation-delay:0s"    d="M26 300 L42 316 L58 300"></path>
-            <path class="st-chev" style="animation-delay:.18s"  d="M26 320 L42 336 L58 320"></path>
-            <path class="st-chev" style="animation-delay:.36s"  d="M26 340 L42 356 L58 340"></path>
-          </g>
-          <g fill="none" stroke="#C9A96E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-            <path class="st-chev" style="animation-delay:0s"    d="M842 100 L858 84 L874 100"></path>
-            <path class="st-chev" style="animation-delay:.18s"  d="M842 80 L858 64 L874 80"></path>
-            <path class="st-chev" style="animation-delay:.36s"  d="M842 60 L858 44 L874 60"></path>
-          </g>
-
-          <g id="txtRed">
-            <text class="st-eyebrow" x="118" y="362" fill="#E7594C" font-family="Jost, sans-serif" font-size="21" font-weight="500" letter-spacing="2.6">STANDARD OF CARE FELL &#8595;</text>
-            <rect x="114" y="344" width="380" height="34" fill="rgba(0,0,0,0)" pointer-events="all"></rect>
-            <g class="st-stat">
-              <rect x="150" y="150" width="352" height="122" rx="12" fill="rgba(18,12,9,.97)" stroke="rgba(231,89,76,.4)" stroke-width="1"></rect>
-              <text x="172" y="194" fill="#E7594C" font-family="'Cormorant Garamond', serif" font-size="38" font-weight="600">2&#215;</text>
-              <text x="172" y="220" fill="#F7F2EC" font-family="Jost, sans-serif" font-size="14.5">higher implant-failure rate for</text>
-              <text x="172" y="240" fill="#F7F2EC" font-family="Jost, sans-serif" font-size="14.5">inexperienced vs. experienced surgeons.</text>
-              <text x="172" y="260" fill="rgba(247,242,236,.5)" font-family="'Courier Prime', monospace" font-size="10.5">Dental Implant Clinical Research Group</text>
-            </g>
-          </g>
-
-          <g id="txtGold">
-            <text class="st-eyebrow" x="600" y="94" text-anchor="end" fill="#C9A96E" font-family="Jost, sans-serif" font-size="21" font-weight="500" letter-spacing="2.4">QUALIFIED SPECIALISTS TAKING</text>
-            <text class="st-eyebrow" x="600" y="120" text-anchor="end" fill="#C9A96E" font-family="Jost, sans-serif" font-size="21" font-weight="500" letter-spacing="2.4">FULL-ARCH BACK &mdash; LEADING IT &#8593;</text>
-            <rect x="150" y="76" width="452" height="52" fill="rgba(0,0,0,0)" pointer-events="all"></rect>
-            <g class="st-stat">
-              <rect x="398" y="150" width="352" height="122" rx="12" fill="rgba(18,12,9,.97)" stroke="rgba(201,169,110,.4)" stroke-width="1"></rect>
-              <text x="728" y="194" text-anchor="end" fill="#E4C88E" font-family="'Cormorant Garamond', serif" font-size="38" font-weight="600">1.3&ndash;1.7%</text>
-              <text x="728" y="220" text-anchor="end" fill="#F7F2EC" font-family="Jost, sans-serif" font-size="14.5">early implant-failure rate for specialists</text>
-              <text x="728" y="240" text-anchor="end" fill="#F7F2EC" font-family="Jost, sans-serif" font-size="14.5">&mdash; about half that of general operators.</text>
-              <text x="728" y="260" text-anchor="end" fill="rgba(247,242,236,.5)" font-family="'Courier Prime', monospace" font-size="10.5">Clinical Oral Investigations &mdash; big-data study</text>
-            </g>
-          </g>
-
-          <g id="stBall">
-            <ellipse cx="0" cy="26" rx="24" ry="6" fill="rgba(0,0,0,.42)" filter="url(#stShadow)"></ellipse>
-            <circle r="26" fill="url(#gRed)"></circle>
-            <circle id="stBallGold" r="26" fill="url(#gGold)" opacity="0"></circle>
-            <circle cx="-8" cy="-9" r="8" fill="rgba(255,255,255,.55)" filter="url(#stShadow)"></circle>
-          </g>
-        </svg>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ THE ROADMAP ============ -->
-<section class="roadmap-section" id="roadmap-section">
-  <div class="roadmap-header">
-    <div class="roadmap-header-content">
-      <p class="roadmap-header-label">THE ROADMAP</p>
-      <h2 class="roadmap-header-title">We Listened to Your Concerns</h2>
-    </div>
-  </div>
-  <div class="roadmap-container" id="roadmapContainer">
-    <div class="roadmap-progress-line-bg"></div>
-    <div class="roadmap-progress-line-fill" id="roadmapProgressLine"></div>
-    <div class="roadmap-milestones">
-      <div class="roadmap-milestone" data-index="0">
-        <div class="roadmap-card">
-          <p class="roadmap-concern-text">"I'm not confident taking the complex cases."</p>
-        </div>
-        <div class="roadmap-icon-wrapper">
-          <div class="roadmap-icon-circle">
-            <svg class="roadmap-icon" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
-          </div>
-          <div class="roadmap-icon-pulse"></div>
-        </div>
-        <div class="roadmap-card">
-          <span class="roadmap-action-heading">MAKE A CHANGE FROM DAY 1</span>
-          <h3 class="roadmap-pillar-title">Pillar 1 — Clinical Training</h3>
-          <p class="roadmap-description">All-on-X and FP1 through pterygoid and zygomatic implants, with surgical mentorship and live-surgery support until your team is fully fluent — so the highest-value cases stay in your practice.</p>
-        </div>
-      </div>
-      <div class="roadmap-milestone right" data-index="1">
-        <div class="roadmap-card">
-          <p class="roadmap-concern-text">"I'm concerned that the patients will disrupt our office flow."</p>
-        </div>
-        <div class="roadmap-icon-wrapper">
-          <div class="roadmap-icon-circle">
-            <svg class="roadmap-icon" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-          </div>
-          <div class="roadmap-icon-pulse"></div>
-        </div>
-        <div class="roadmap-card">
-          <span class="roadmap-action-heading">RUN DAY-TO-DAY SMOOTHLY</span>
-          <h3 class="roadmap-pillar-title">Pillar 2 — Workflow Intelligence</h3>
-          <p class="roadmap-description">Photogrammetry, IOS scanning, planning, printing, and prosthetics brought in-house — so cases move faster and more predictably, on your schedule, not your lab's availability.</p>
-        </div>
-      </div>
-      <div class="roadmap-milestone" data-index="2">
-        <div class="roadmap-card">
-          <p class="roadmap-concern-text">"There's no transparency in paid ads."</p>
-        </div>
-        <div class="roadmap-icon-wrapper">
-          <div class="roadmap-icon-circle">
-            <svg class="roadmap-icon" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"></path><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"></path></svg>
-          </div>
-          <div class="roadmap-icon-pulse"></div>
-        </div>
-        <div class="roadmap-card">
-          <span class="roadmap-action-heading">SET UP YOUR INFRASTRUCTURE FROM DAY 1</span>
-          <h3 class="roadmap-pillar-title">Pillar 3 — DTC Marketing</h3>
-          <p class="roadmap-description">Landing pages, Meta and Google advertising, and CRM nurture automation with call management and KPI tracking.</p>
-        </div>
-      </div>
-      <div class="roadmap-milestone right" data-index="3">
-        <div class="roadmap-card">
-          <p class="roadmap-concern-text">"If I market direct-to-consumer, I'll torch my GP referrals."</p>
-        </div>
-        <div class="roadmap-icon-wrapper">
-          <div class="roadmap-icon-circle">
-            <svg class="roadmap-icon" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
-          </div>
-          <div class="roadmap-icon-pulse"></div>
-        </div>
-        <div class="roadmap-card">
-          <h3 class="roadmap-pillar-title">Pillar 4 — Inner Circle</h3>
-          <p class="roadmap-description">Connect to your community and protect your referrals — an inner circle built to be ready for the future.</p>
-        </div>
-      </div>
-    </div>
-    <div class="roadmap-end-message" id="roadmapEndMessage">
-      <div class="roadmap-end-border">
-        <div class="roadmap-end-content">
-          <h2 class="roadmap-end-title">And Beyond...</h2>
-          <p class="roadmap-end-text">The journey continues with more exciting updates</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FOUNDER ============ -->
-<section class="section-dark" id="founder">
-  <div class="wrap narrow center">
-    <h2 class="rv" style="color:var(--cream);font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.08">Built For &amp; Led By a Surgeon</h2>
-    <p class="label rv d1" style="margin-top:22px">Dr. L. Eric Pulver, DDS, FRCD(C)</p>
-    <div class="btn-row rv d2" style="justify-content:center">
-      <a href="founder.html" class="btn btn-outline">Read Full Bio</a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CTA BAND ============ -->
-<section class="cta-band orbs">
-  <div class="orbs-bg" aria-hidden="true">
-    <span class="orb teal o1"></span><span class="orb teal o2"></span><span class="orb teal o3"></span><span class="orb teal o4"></span><span class="orb teal o5"></span>
-  </div>
-  <div class="wrap narrow" style="position:relative;z-index:1">
-    <h2 class="rv" style="font-size:clamp(2.6rem,6vw,4.4rem)">Your Next Step</h2>
-    <div class="btn-row rv d1" style="justify-content:center">
-      <a href="partner.html#book" class="btn btn-gold">Request an Introduction Call</a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FOOTER ============ -->
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <img class="footer-logo" src="https://raw.githubusercontent.com/skylar-ship-it/IW/main/logo3D.png" alt="Implanted Wisdom logo">
-        <span class="name">Implanted Wisdom</span>
-        <h4 style="margin-top:20px">IW Affirmations</h4>
-        <p style="font-family:var(--display);font-size:1.3rem;color:var(--cream);margin-bottom:8px"><span style="color:#c9c4bd;font-weight:700">I</span> <span style="color:var(--cream);font-weight:700">W</span>ill be the change.</p>
-        <p style="font-size:0.88rem;color:var(--cream-70);max-width:34ch">We believe in affirmations and visualize an abundant future together.</p>
-      </div>
-      <div>
-        <h4>Platform</h4>
-        <a href="the-system.html">The System</a>
-        <a href="training-tech.html">Training &amp; Tech</a>
-        <a href="partner.html">Partner With Us</a>
-        <a href="https://portal.implantedwisdom.com/">Partner Login</a>
-      </div>
-    </div>
-    <div class="footer-legal">
-      <span>© 2026 Implanted Wisdom</span>
-    </div>
-  </div>
-</footer>
-
-<script>
-/* scroll reveals */
-(function(){
-  var els=document.querySelectorAll('.rv');
-  if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in');}); return; }
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
-  },{ threshold:.14, rootMargin:'0px 0px -6% 0px' });
-  els.forEach(function(e){ io.observe(e); });
-})();
-
-/* Sphere & track — looping physics animation */
-(function(){
-  var stage=document.getElementById('shiftStage'); if(!stage) return;
-  var path=document.getElementById('stPath'),
-      ball=document.getElementById('stBall'), ballGold=document.getElementById('stBallGold'),
-      txtGold=document.getElementById('txtGold'), txtRed=document.getElementById('txtRed');
-  var L=path.getTotalLength(), R=26, D=3000, t0=null, rafId=null;
-  var eIO=function(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;};
-  function place(frac){ var p=path.getPointAtLength(frac*L); ball.setAttribute('transform','translate('+p.x+' '+(p.y-R)+')'); }
-  function setText(g,o){ [].forEach.call(g.querySelectorAll('.st-eyebrow'),function(e){e.style.opacity=o;}); }
-  function reset(){ if(rafId){cancelAnimationFrame(rafId);rafId=null;} place(0); ballGold.style.opacity=0; setText(txtGold,0); setText(txtRed,0); }
-  function frame(now){
-    if(!t0)t0=now;
-    var t=Math.min((now-t0)/D,1);
-    var f=eIO(t);
-    place(f);
-    ballGold.style.opacity=f;
-    setText(txtRed,  Math.min(Math.max((t-0.04)/0.16,0),1));
-    setText(txtGold, Math.min(Math.max((t-0.55)/0.3,0),1));
-    if(t<1){ rafId=requestAnimationFrame(frame); } else { rafId=null; }
-  }
-  function start(){ t0=null; if(rafId)cancelAnimationFrame(rafId); rafId=requestAnimationFrame(frame); }
-  reset();
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){ es.forEach(function(e){
-      if(e.isIntersecting){ start(); } else { reset(); } }); },{threshold:0.3});
-    io.observe(stage);
-  } else { start(); }
-})();
-
-/* Roadmap Section */
-(function() {
-  const observerOptions = { threshold: 0.2, rootMargin: '-100px' };
-  const milestoneObserver = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        const icon = entry.target.querySelector('.roadmap-icon-circle');
-        if (icon) { setTimeout(() => { icon.classList.add('visible'); }, 300); }
-      }
-    });
-  }, observerOptions);
-  document.querySelectorAll('.roadmap-milestone').forEach((m) => { milestoneObserver.observe(m); });
-  const endMessage = document.getElementById('roadmapEndMessage');
-  if (endMessage) { milestoneObserver.observe(endMessage); }
-  const roadmapContainer = document.getElementById('roadmapContainer');
-  const progressLine = document.getElementById('roadmapProgressLine');
-  function updateProgressLine() {
-    if (!roadmapContainer || !progressLine) return;
-    const containerRect = roadmapContainer.getBoundingClientRect();
-    const containerTop = containerRect.top + window.scrollY;
-    const containerHeight = containerRect.height;
-    const scrolled = window.scrollY - containerTop;
-    const percentage = Math.max(0, Math.min(1, scrolled / containerHeight));
-    progressLine.style.height = (percentage * 100) + '%';
-  }
-  window.addEventListener('scroll', updateProgressLine, {passive:true});
-  window.addEventListener('resize', updateProgressLine);
-  updateProgressLine();
-})();
-</script>
-
-</body>
-</html>
+@font-face{font-family:Libertinus;src:url(fonts/libertinus.woff2) format("woff2");font-display:swap}
+@font-face{font-family:InterV;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@property --a{syntax:"<angle>";inherits:true;initial-value:0deg}
+:root{color-scheme:light;--night:#0f2a2a;--teal:#1c3532;--mid:#245c5c;--gold:#c9a96e;--lit:#e6cf9f;--ink:#1e1612;--cream:#f7f2ec;--soft:#54504b;--g:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.65 InterV,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Libertinus,Georgia,serif;font-weight:400;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,6vw,90px);line-height:1;letter-spacing:-.012em}h2{font-size:clamp(36px,4.8vw,62px);line-height:1.06}h3{font-size:clamp(25px,2.5vw,33px);line-height:1.18}
+p{margin:0;max-width:62ch;text-wrap:pretty}img{display:block;max-width:100%;height:auto}a{color:inherit;text-underline-offset:4px}ul{margin:0;padding:0;list-style:none}
+.in{max-width:1240px;margin:auto}section{padding:clamp(72px,9.5vw,136px) var(--g)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;background:var(--gold);color:var(--ink);font-weight:550;text-decoration:none;border-radius:2px}.btn:hover{background:var(--lit)}.btn.o{background:none;color:inherit;border:1px solid currentColor}.row{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.cream{background:var(--cream)}.night{background:var(--night);color:var(--cream)}.tealb{background:var(--teal);color:var(--cream)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(40px,7vw,110px)}.lead{font-size:19px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px clamp(28px,4vw,64px);margin-top:56px}.g3>div{border-top:2px solid var(--gold);padding-top:20px}.g3 p{margin-top:12px;font-size:16px}
+.kick{font-weight:600;color:var(--mid);margin-bottom:8px}.night .kick,.tealb .kick{color:var(--lit)}
+header{position:sticky;top:0;z-index:9;background:var(--night);color:var(--cream);padding:0 var(--g)}
+header .in{display:flex;align-items:center;gap:26px;min-height:76px}header .lg{display:flex;align-items:center;gap:14px;text-decoration:none;font:400 19px Libertinus,Georgia,serif;letter-spacing:.16em;color:var(--lit);white-space:nowrap}header .lg img{height:46px;width:auto}
+header nav{margin-left:auto;display:flex;align-items:center;gap:28px;font-size:15px}header nav a{flex:none;text-decoration:none;padding:12px 0;white-space:nowrap}header nav a:hover,header nav a.now{color:var(--lit)}header nav a.pw{background:var(--gold);color:var(--ink);padding:10px 18px;border-radius:2px;font-weight:550}
+@media(max-width:900px){header .in{flex-wrap:wrap;gap:0 20px;padding:12px 0 4px}header nav{margin:0;width:100%;gap:22px;overflow-x:auto}header nav a.pw{order:-1}header .lg img{height:38px}header .lg{font-size:16px}.two,.g3{grid-template-columns:1fr}.g3{gap:34px}}
+.top{background:#0b2b2c;color:var(--cream);padding-block:clamp(80px,11vw,160px)}.top p{margin-top:24px;font-size:20px;color:#dfe6e2}
+.hero{background:#0b2b2c;color:var(--cream);padding:0;overflow:hidden}.hero .in{max-width:none;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);min-height:min(820px,calc(100svh - 76px))}
+.hero .tx{align-self:center;padding:64px 20px 64px max(var(--g),calc((100vw - 1240px)/2));position:relative;z-index:2}.hello{font:400 clamp(21px,2vw,28px)/1.3 Libertinus,Georgia,serif;color:var(--lit);margin-bottom:22px}
+.arch{position:relative;background:url(img/arch.webp) 50% 0/cover}.arch::before{content:"";position:absolute;inset:0 60% 0 0;background:linear-gradient(90deg,#0b2b2c,transparent)}
+.bar1{background:var(--gold);color:var(--ink);padding:20px var(--g);text-align:center;font-size:clamp(17px,1.6vw,20px)}.bar1 p{margin:auto}
+@media(max-width:900px){.hero .in{grid-template-columns:1fr;min-height:0}.arch{height:92vw;max-height:540px;order:-1}.arch::before{inset:60% 0 0;background:linear-gradient(transparent,#0b2b2c)}.hero .tx{padding:20px var(--g) 64px}}
+/* logo */
+.iw{position:absolute;left:50%;top:54%;width:min(54%,380px);aspect-ratio:805/1000;transform:translate(-50%,-50%);filter:drop-shadow(0 20px 22px #0008)}
+@media(max-width:900px){.iw{width:min(50%,260px)}}
+.iw img{position:absolute;max-width:none}.iw::before{content:"";position:absolute;inset:-30%;background:radial-gradient(closest-side circle at 50% 55%,#ffe2a0cc,#e6b95a50 38%,#0000);opacity:0;animation:glow 2.2s ease-out 1s both}
+.iw .frame{animation:jolt .7s ease-out 1.02s both}
+.iw .tree{position:absolute;inset:0;animation:drop .75s cubic-bezier(.6,0,.95,.55) .3s both,drive 2.8s cubic-bezier(.35,0,.25,1) 1.05s forwards}
+.iw .scr{position:absolute;background:url(img/screw.webp) 0 0/1600% 100%;animation:turn .35s steps(16) 1.05s 8}
+.iw .crown{position:absolute;inset:0;transform-origin:51% 51%}.iw .leaf{transform-origin:var(--o);will-change:rotate}
+@keyframes drop{from{translate:0 -190%}to{translate:0 -16%}}
+@keyframes drive{from{translate:0 -16%}to{translate:0 0}}
+@keyframes turn{to{background-position:106.6667% 0}}
+@keyframes jolt{0%{translate:0 0}18%{translate:0 3%}40%{translate:0 -1.2%}65%{translate:0 .5%}to{translate:0 0}}
+@keyframes glow{0%{opacity:0;scale:.5}15%{opacity:1}to{opacity:0;scale:1.25}}
+/* case */
+.lab{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);margin-top:48px;align-items:center}
+.jaw{position:relative;aspect-ratio:var(--ar);transition:--a 1s cubic-bezier(.4,0,.2,1)}.jaw>img,.jaw svg{position:absolute;inset:0;width:100%;height:100%}.jaw .real{-webkit-mask:conic-gradient(from 270deg at 50% 106%,#000 calc(var(--a) - 2deg),#0000 calc(var(--a) + 2deg));mask:conic-gradient(from 270deg at 50% 106%,#000 calc(var(--a) - 2deg),#0000 calc(var(--a) + 2deg))}
+.t{cursor:pointer}.t image{opacity:0;transition:opacity .7s .25s}.t.at image{opacity:1}
+.file{background:#fff;color:var(--ink);border-radius:6px;overflow:hidden;box-shadow:0 30px 60px #0006}.fb{display:flex;justify-content:space-between;gap:12px;background:var(--mid);color:#fff;padding:14px 24px;font-size:14px}
+.body{padding:26px 24px 24px;min-height:404px}.body h3{margin-bottom:14px}.body p{font-size:16px}#ct{font-size:15px;color:var(--mid);font-weight:600;margin-bottom:8px}
+.own{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;margin:20px 0;font-size:15px}.own dt{color:var(--soft)}.own dd{margin:0;font-weight:550}
+.body ul{display:flex;flex-wrap:wrap;gap:8px}.body li{background:#eaf1ef;color:#184747;padding:6px 12px;font-size:14px;border-radius:3px}
+.st{display:flex;gap:12px;padding:0 24px 24px}.st button{flex:1;min-height:48px;font:550 15px InterV,Arial,sans-serif;border:1px solid var(--mid);background:#fff;color:var(--mid);border-radius:2px;cursor:pointer}.st button+button{background:var(--mid);color:#fff}.st button:disabled{opacity:.35;cursor:default}.note{margin-top:26px;font-size:14px;color:#a9bbb5}
+@media(max-width:900px){.lab{grid-template-columns:1fr}.body{min-height:430px}}
+/* parts */
+.shift{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px);margin-top:48px}.shift .n{font:400 clamp(68px,9vw,128px)/.95 Libertinus,Georgia,serif;color:var(--mid);max-width:none}.shift p+p{margin-top:14px}.shift small{display:block;margin-top:10px;font-size:14px;color:var(--soft)}
+.con{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px clamp(40px,7vw,110px);padding:44px 0;border-top:1px solid #cdbf9f}.con .q{font:400 clamp(27px,3.1vw,41px)/1.14 Libertinus,Georgia,serif;text-wrap:balance}.con h3{font-size:25px;margin-bottom:10px}
+.beyond{text-align:center}.beyond p{margin:18px auto 0}
+.doc{padding-bottom:0}.doc .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(32px,6vw,100px);align-items:end}.doc .in>img{width:100%;max-width:470px;margin:0 auto}.doc .bio{padding-bottom:clamp(72px,10vw,136px)}
+.pil{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(40px,7vw,110px)}.pil div{padding:36px 0;border-top:1px solid #cdbf9f}.pil p{margin-top:12px}
+.lst li{padding:15px 0;border-top:1px solid #0002}.tealb .lst li,.night .lst li{border-color:#fff3}.lst{margin-top:26px}
+.fig{margin:0;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:var(--teal);color:var(--cream)}.fig img{width:100%;height:100%;object-fit:cover;max-height:540px}.fig figcaption{align-self:center;padding:clamp(28px,4vw,60px)}.fig p{margin-top:18px;color:#dfe6e2}
+.steps ol{list-style:none;counter-reset:s;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px}.steps li{counter-increment:s}.steps li::before{content:counter(s);display:block;font:400 76px/1 Libertinus,Georgia,serif;color:#a88546;margin-bottom:16px}.steps li p{margin-top:12px;font-size:16px}
+.ppl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:52px}.ppl figure{margin:0;grid-column:span 2}.ppl figure:nth-child(-n+2){grid-column:span 3}.pr{display:grid;grid-template-columns:1fr 1fr;gap:3px}.pr img{width:100%;aspect-ratio:3/4;object-fit:cover}.ppl figcaption{display:grid;grid-template-columns:1fr 1fr;gap:3px;font-size:15px;color:var(--soft);padding-top:10px}
+.txt p+p{margin-top:20px}.txt h2{margin-bottom:28px}video{width:100%;display:block;aspect-ratio:16/9;background:#fff;border:1px solid #ddd6cb}summary{cursor:pointer;min-height:44px;font-weight:550;color:var(--mid)}
+.cta{position:relative;background:#6b4a22 url(img/brass.webp) 60% 40%/cover;color:#fff}.cta::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#160e08f0,#160e08b8 55%,#160e0826)}.cta .in{position:relative}.cta p{margin-top:20px;font-size:19px}
+.mail{font:400 clamp(24px,3.6vw,44px)/1.2 Libertinus,Georgia,serif;overflow-wrap:anywhere}
+@media(max-width:900px){.shift,.con,.pil,.fig,.doc .in{grid-template-columns:1fr}.steps ol{grid-template-columns:1fr 1fr}.ppl figure,.ppl figure:nth-child(-n+2){grid-column:1/-1}.doc .in>img{order:2;max-width:380px}.doc .bio{padding-bottom:20px}}@media(max-width:520px){.steps ol{grid-template-columns:1fr}}
+footer{background:var(--night);color:#b9c8c3;padding:44px var(--g);font-size:15px;border-top:1px solid #ffffff24}footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 40px}footer nav{display:flex;flex-wrap:wrap;gap:12px 28px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:1100px){.g4{grid-template-columns:1fr 1fr}}@media(max-width:560px){.g4{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="in"><a class="lg" href="index.html"><img src="img/emblem.webp" alt="" width="640" height="795"><span>IMPLANTED WISDOM</span></a><nav aria-label="Main"><a data-n="home" class=" now" href="index.html">Home</a><a data-n="system" class="" href="the-system.html">The System</a><a data-n="training" class="" href="training-tech.html">Training &amp; Tech</a><a href="https://portal.implantedwisdom.com/">Log In</a><a data-n="partner" class="pw" href="partner.html">Partner With Us</a></nav></div></header><main><section class="hero"><div class="in"><div class="tx"><p class="hello"><span id="hi">Good evening</span>, welcome to Implanted Wisdom.</p><h1 style="font-size:clamp(38px,4.9vw,76px)"><span style="white-space:nowrap">A Surgeon-Led</span><br>Boutique Consultancy</h1><div class="row"><a class="btn" href="the-system.html">The System</a><a class="btn o" href="partner.html">Partner With Us</a></div></div><div class="arch"><div class="iw" role="img" aria-label="Implanted Wisdom emblem: a tree growing from a dental implant, set into a W"><img class="frame" src="img/frame.webp" alt="" style="left:1.615%;top:0.200%;width:98.137%;height:98.200%"><div class="tree"><div class="scr" style="left:41.615%;top:55.200%;width:19.876%;height:25.400%"></div><div class="crown"><img src="img/tree.webp" alt="" style="left:28.447%;top:11.800%;width:44.845%;height:44.700%"><img class="leaf" src="img/l0.webp" alt="" style="left:44.845%;top:0.200%;width:10.559%;height:12.600%;--o:59% 95%" data-v="-0.11,-0.81,0.51"><img class="leaf" src="img/l1.webp" alt="" style="left:56.894%;top:4.200%;width:13.043%;height:11.500%;--o:17% 85%" data-v="0.49,-0.58,0.59"><img class="leaf" src="img/l2.webp" alt="" style="left:30.807%;top:4.200%;width:13.540%;height:12.300%;--o:86% 80%" data-v="-0.56,-0.52,0.42"><img class="leaf" src="img/l3.webp" alt="" style="left:20.248%;top:9.700%;width:15.031%;height:10.300%;--o:85% 86%" data-v="-0.61,-0.54,0.33"><img class="leaf" src="img/l4.webp" alt="" style="left:68.571%;top:9.700%;width:12.671%;height:10.100%;--o:4% 86%" data-v="0.67,-0.52,0.69"><img class="leaf" src="img/l5.webp" alt="" style="left:34.534%;top:14.400%;width:13.292%;height:12.400%;--o:80% 74%" data-v="-0.46,-0.43,0.45"><img class="leaf" src="img/l6.webp" alt="" style="left:55.528%;top:15.100%;width:13.540%;height:13.400%;--o:10% 66%" data-v="0.62,-0.31,0.57"><img class="leaf" src="img/l7.webp" alt="" style="left:14.286%;top:18.000%;width:17.888%;height:10.000%;--o:88% 58%" data-v="-0.79,-0.11,0.30"><img class="leaf" src="img/l8.webp" alt="" style="left:71.925%;top:18.400%;width:15.155%;height:9.400%;--o:4% 57%" data-v="0.80,-0.10,0.73"><img class="leaf" src="img/l9.webp" alt="" style="left:19.876%;top:26.400%;width:12.671%;height:10.600%;--o:100% 20%" data-v="-0.73,0.46,0.33"><img class="leaf" src="img/l10.webp" alt="" style="left:69.814%;top:26.000%;width:12.671%;height:10.700%;--o:6% 23%" data-v="0.64,0.41,0.71"><img class="leaf" src="img/l11.webp" alt="" style="left:29.689%;top:31.300%;width:14.161%;height:10.800%;--o:82% 5%" data-v="-0.53,0.70,0.41"><img class="leaf" src="img/l12.webp" alt="" style="left:60.000%;top:31.200%;width:13.416%;height:10.800%;--o:16% 6%" data-v="0.53,0.69,0.62"></div></div></div></div></div></section>
+<div class="bar1"><p>Now working with a multi-surgeon group in West Michigan.</p></div>
+<section><div class="in"><h2>The Shift</h2><div class="shift"><div><p class="kick">Standard of care fell</p><p class="n">2×</p><p>higher implant-failure rate for inexperienced vs. experienced surgeons.</p><small>Dental Implant Clinical Research Group. Lambert, Morris and Ochi, Journal of Oral and Maxillofacial Surgery, 1997.</small></div>
+<div><p class="kick">Qualified specialists taking full-arch back — leading it</p><p class="n">26,865</p><p>implants studied across oral surgeons and periodontists. Implants placed in training was the only predictor of early failure.</p><small>Clinical Oral Investigations — big-data study. Findler et al., 2022. Both studies cover dental implants generally.</small></div></div></div></section>
+<section class="cream"><div class="in"><p class="kick">The Roadmap</p><h2 style="margin-bottom:56px">We Listened to Your Concerns</h2><div class="con"><p class="q">“I’m not confident taking the complex cases.”</p><div><p class=kick>Make a change from Day 1</p><h3>Pillar 1 — Clinical Training</h3><p>All-on-X and FP1 through pterygoid and zygomatic implants, with surgical mentorship and live-surgery support until your team is fully fluent — so the highest-value cases stay in your practice.</p></div></div><div class="con"><p class="q">“I’m concerned that the patients will disrupt our office flow.”</p><div><p class=kick>Run day-to-day smoothly</p><h3>Pillar 2 — Digital Workflow</h3><p>Photogrammetry, IOS scanning, planning, printing, and prosthetics brought in-house — so cases move faster and more predictably, on your schedule, not your lab’s availability.</p></div></div><div class="con"><p class="q">“There’s no transparency in paid ads.”</p><div><p class=kick>Set up your infrastructure from Day 1</p><h3>Pillar 3 — DTC Marketing</h3><p>Landing pages, Meta and Google advertising, and CRM nurture automation with call management and KPI tracking.</p></div></div><div class="con"><p class="q">“If I market direct-to-consumer, I’ll torch my GP referrals.”</p><div><h3>Pillar 4 — Inner Circle Network</h3><p>Connect to your community and protect your referrals — an inner circle built to be ready for the future.</p></div></div></div></section><section class="night"><div class="in"><div class="two" style="align-items:end"><h2>One case, start to finish</h2><p style="color:#cfdad5">Tap a tooth or step forward. The scan becomes real teeth as the case moves, and the case file shows who has it and what they need.</p></div>
+<div class="lab"><div class="jaw" id="jaw" style="--ar:1120/800;--a:101.9deg"><img src="img/jaw-scan.webp" alt="Upper arch of teeth shown as a 3D scan turning into natural teeth"><img class="real" src="img/jaw-real.webp" alt=""><svg viewBox="0 0 1120 800" aria-hidden="true"><g class="t" data-s="0"><clipPath id="c0"><path d="M112.0 757.1L105.0 756.3L97.0 751.2L88.0 741.8L81.6 732.0L78.5 722.0L77.0 707.0L72.4 696.0L69.7 683.0L70.4 669.0L71.7 659.0L72.7 657.0L83.0 661.0L87.0 661.4L105.0 658.3L118.0 657.2L124.0 657.5L138.0 662.6L147.0 667.1L160.0 670.7L172.0 675.0L178.0 675.6L188.0 674.2L194.0 672.4L199.0 670.4L206.0 666.2L210.9 662.0L215.1 657.0L220.9 645.0L222.0 644.3L231.0 648.8L236.6 654.0L239.4 662.0L240.4 671.0L239.6 684.0L239.9 699.0L239.1 704.0L234.4 715.0L229.1 724.0L221.0 734.4L215.0 739.6L195.0 751.3L190.0 753.3L179.0 755.8L171.0 755.4L161.0 751.0L148.0 750.5L138.0 748.5L123.0 753.0L112.0 757.1Z"/></clipPath><image href="img/jaw-gold.webp" width="1120" height="800" clip-path="url(#c0)"/><path d="M112.0 757.1L105.0 756.3L97.0 751.2L88.0 741.8L81.6 732.0L78.5 722.0L77.0 707.0L72.4 696.0L69.7 683.0L70.4 669.0L71.7 659.0L72.7 657.0L83.0 661.0L87.0 661.4L105.0 658.3L118.0 657.2L124.0 657.5L138.0 662.6L147.0 667.1L160.0 670.7L172.0 675.0L178.0 675.6L188.0 674.2L194.0 672.4L199.0 670.4L206.0 666.2L210.9 662.0L215.1 657.0L220.9 645.0L222.0 644.3L231.0 648.8L236.6 654.0L239.4 662.0L240.4 671.0L239.6 684.0L239.9 699.0L239.1 704.0L234.4 715.0L229.1 724.0L221.0 734.4L215.0 739.6L195.0 751.3L190.0 753.3L179.0 755.8L171.0 755.4L161.0 751.0L148.0 750.5L138.0 748.5L123.0 753.0L112.0 757.1Z" fill="#0000"/></g><g class="t" data-s="0"><clipPath id="c1"><path d="M185.0 675.0L178.0 675.9L172.0 675.4L159.0 670.8L147.0 667.5L133.0 660.9L123.0 657.7L104.0 658.8L89.0 661.6L83.0 661.4L76.0 658.6L72.0 656.0L66.5 649.0L58.5 630.0L53.5 610.0L53.4 590.0L57.6 566.0L57.7 545.0L60.3 533.0L65.7 520.0L74.0 504.4L81.0 498.6L83.0 497.7L84.0 498.2L89.0 508.7L97.0 516.1L106.0 518.2L123.0 520.3L138.0 524.2L153.0 525.5L175.0 520.6L188.0 520.1L205.0 515.3L217.0 509.3L219.0 509.8L226.0 514.3L230.0 518.0L233.6 523.0L235.6 528.0L236.6 535.0L240.4 548.0L241.9 560.0L241.9 570.0L239.3 582.0L231.7 603.0L224.5 636.0L217.3 654.0L211.4 662.0L206.0 666.6L200.0 670.3L192.0 673.4L185.0 675.0Z"/></clipPath><image href="img/jaw-gold.webp" width="1120" height="800" clip-path="url(#c1)"/><path d="M185.0 675.0L178.0 675.9L172.0 675.4L159.0 670.8L147.0 667.5L133.0 660.9L123.0 657.7L104.0 658.8L89.0 661.6L83.0 661.4L76.0 658.6L72.0 656.0L66.5 649.0L58.5 630.0L53.5 610.0L53.4 590.0L57.6 566.0L57.7 545.0L60.3 533.0L65.7 520.0L74.0 504.4L81.0 498.6L83.0 497.7L84.0 498.2L89.0 508.7L97.0 516.1L106.0 518.2L123.0 520.3L138.0 524.2L153.0 525.5L175.0 520.6L188.0 520.1L205.0 515.3L217.0 509.3L219.0 509.8L226.0 514.3L230.0 518.0L233.6 523.0L235.6 528.0L236.6 535.0L240.4 548.0L241.9 560.0L241.9 570.0L239.3 582.0L231.7 603.0L224.5 636.0L217.3 654.0L211.4 662.0L206.0 666.6L200.0 670.3L192.0 673.4L185.0 675.0Z" fill="#0000"/></g><g class="t" data-s="1"><clipPath id="c2"><path d="M158.0 525.0L152.0 525.9L138.0 524.5L123.0 520.7L99.0 517.3L94.0 514.3L89.5 510.0L85.5 503.0L83.4 497.0L80.7 483.0L78.7 462.0L79.6 449.0L81.7 441.0L97.7 405.0L103.0 396.1L106.5 392.0L111.0 388.6L122.0 384.5L125.2 385.0L127.0 398.3L130.9 410.0L136.0 417.2L142.0 422.2L166.0 428.6L182.0 435.3L218.0 440.4L232.0 440.4L233.4 442.0L236.3 459.0L236.4 470.0L235.4 479.0L231.3 492.0L226.5 500.0L223.1 504.0L218.8 508.0L212.0 512.6L203.0 516.4L188.0 520.5L175.0 521.0L158.0 525.0Z"/></clipPath><image href="img/jaw-gold.webp" width="1120" height="800" clip-path="url(#c2)"/><path d="M158.0 525.0L152.0 525.9L138.0 524.5L123.0 520.7L99.0 517.3L94.0 514.3L89.5 510.0L85.5 503.0L83.4 497.0L80.7 483.0L78.7 462.0L79.6 449.0L81.7 441.0L97.7 405.0L103.0 396.1L106.5 392.0L111.0 388.6L122.0 384.5L125.2 385.0L127.0 398.3L130.9 410.0L136.0 417.2L142.0 422.2L166.0 428.6L182.0 435.3L218.0 440.4L232.0 440.4L233.4 442.0L236.3 459.0L236.4 470.0L235.4 479.0L231.3 492.0L226.5 500.0L223.1 504.0L218.8 508.0L212.0 512.6L203.0 516.4L188.0 520.5L175.0 521.0L158.0 525.0Z" fill="#0000"/></g><g class="t" data-s="1"><clipPath id="c3"><path d="M227.0 441.0L217.0 440.7L182.0 435.6L162.9 428.0L144.0 423.5L139.5 421.0L135.4 417.0L130.6 410.0L128.5 405.0L125.7 392.0L123.3 366.0L123.5 353.0L125.6 343.0L131.0 332.1L150.9 303.0L160.0 293.4L164.0 290.2L169.0 287.7L175.0 287.4L177.8 298.0L183.6 309.0L190.0 316.5L198.0 321.3L210.0 325.2L217.0 325.2L225.0 323.2L240.0 315.0L243.0 314.5L266.0 331.4L270.6 338.0L283.6 380.0L283.7 393.0L280.5 404.0L272.6 418.0L266.5 425.0L260.0 430.4L254.0 434.4L247.0 437.5L236.0 440.2L227.0 441.0Z"/></clipPath><image href="img/jaw-gold.webp" width="1120" height="800" clip-path="url(#c3)"/><path d="M227.0 441.0L217.0 440.7L182.0 435.6L162.9 428.0L144.0 423.5L139.5 421.0L135.4 417.0L130.6 410.0L128.5 405.0L125.7 392.0L123.3 366.0L123.5 353.0L125.6 343.0L131.0 332.1L150.9 303.0L160.0 293.4L164.0 290.2L169.0 287.7L175.0 287.4L177.8 298.0L183.6 309.0L190.0 316.5L198.0 321.3L210.0 325.2L217.0 325.2L225.0 323.2L240.0 315.0L243.0 314.5L266.0 331.4L270.6 338.0L283.6 380.0L283.7 393.0L280.5 404.0L272.6 418.0L266.5 425.0L260.0 430.4L254.0 434.4L247.0 437.5L236.0 440.2L227.0 441.0Z" fill="#0000"/></g><g class="t" data-s="2"><clipPath id="c4"><path d="M219.0 325.1L210.0 325.6L198.0 321.7L190.0 317.0L183.2 309.0L179.6 303.0L175.8 292.0L173.7 263.0L174.5 254.0L179.5 232.0L188.6 199.0L191.6 190.0L197.4 179.0L206.0 168.8L212.0 163.5L219.0 158.9L230.0 153.6L235.0 152.3L244.0 151.9L251.0 154.6L258.7 161.0L276.0 169.8L278.7 172.0L271.9 192.0L270.0 199.9L270.0 207.0L272.0 214.9L274.8 222.0L277.7 226.0L285.0 232.1L291.0 233.9L295.0 234.1L310.3 232.0L311.6 250.0L310.5 263.0L308.5 272.0L306.0 277.0L300.5 283.0L294.0 287.8L261.0 305.6L237.0 316.8L225.0 323.5L219.0 325.1Z"/></clipPath><image href="img/jaw-gold.webp" width="1120" height="800" clip-path="url(#c4)"/><path d="M219.0 325.1L210.0 325.6L198.0 321.7L190.0 317.0L183.2 309.0L179.6 303.0L175.8 292.0L173.7 263.0L174.5 254.0L179.5 232.0L188.6 199.0L191.6 190.0L197.4 179.0L206.0 168.8L212.0 163.5L219.0 158.9L230.0 153.6L235.0 152.3L244.0 151.9L251.0 154.6L258.7 161.0L276.0 169.8L278.7 172.0L271.9 192.0L270.0 199.9L270.0 207.0L272.0 214.9L274.8 222.0L277.7 226.0L285.0 232.1L291.0 233.9L295.0 234.1L310.3 232.0L311.6 250.0L310.5 263.0L308.5 272.0L306.0 277.0L300.5 283.0L294.0 287.8L261.0 305.6L237.0 316.8L225.0 323.5L219.0 325.1Z" fill="#0000"/></g><g class="t" data-s="2"><clipPath id="c5"><path d="M300.0 234.2L292.0 234.4L287.0 233.3L283.0 231.4L278.1 227.0L274.4 222.0L271.7 215.0L269.6 207.0L269.6 200.0L271.6 192.0L279.6 169.0L288.5 148.0L297.5 132.0L307.6 119.0L315.0 111.8L325.0 105.6L331.0 103.6L347.0 101.2L358.0 102.7L369.0 106.4L389.0 116.6L395.0 120.7L398.6 125.0L398.8 138.0L402.0 147.6L406.0 153.7L414.3 161.0L408.4 187.0L406.2 192.0L401.0 199.9L391.0 208.6L379.0 214.3L369.0 216.3L347.0 218.8L320.0 229.4L300.0 234.2Z"/></clipPath><image href="img/jaw-gold.webp" width="1120" height="800" clip-path="url(#c5)"/><path d="M300.0 234.2L292.0 234.4L287.0 233.3L283.0 231.4L278.1 227.0L274.4 222.0L271.7 215.0L269.6 207.0L269.6 200.0L271.6 192.0L279.6 169.0L288.5 148.0L297.5 132.0L307.6 119.0L315.0 111.8L325.0 105.6L331.0 103.6L347.0 101.2L358.0 102.7L369.0 106.4L389.0 116.6L395.0 120.7L398.6 125.0L398.8 138.0L402.0 147.6L406.0 153.7L414.3 161.0L408.4 187.0L406.2 192.0L401.0 199.9L391.0 208.6L379.0 214.3L369.0 216.3L347.0 218.8L320.0 229.4L300.0 234.2Z" fill="#0000"/></g><g class="t" data-s="3"><clipPath id="c6"><path d="M494.0 176.2L486.0 176.8L458.0 173.7L438.0 173.3L433.0 172.3L428.0 170.2L424.0 167.8L420.0 163.9L410.0 157.9L403.5 151.0L399.6 143.0L398.6 139.0L397.9 132.0L398.6 124.0L402.9 113.0L412.2 96.0L435.0 74.7L444.0 68.6L466.0 58.6L479.0 54.5L491.0 51.7L501.0 50.4L514.0 50.2L527.0 51.3L532.0 52.5L540.0 56.5L547.0 61.5L552.5 68.0L555.5 75.0L556.5 82.0L556.5 100.0L555.4 112.0L553.8 119.0L550.2 126.0L544.0 134.2L531.4 157.0L525.0 164.5L520.0 168.1L513.0 171.5L503.0 174.5L494.0 176.2Z"/></clipPath><image href="img/jaw-gold.webp" width="1120" height="800" clip-path="url(#c6)"/><path d="M494.0 176.2L486.0 176.8L458.0 173.7L438.0 173.3L433.0 172.3L428.0 170.2L424.0 167.8L420.0 163.9L410.0 157.9L403.5 151.0L399.6 143.0L398.6 139.0L397.9 132.0L398.6 124.0L402.9 113.0L412.2 96.0L435.0 74.7L444.0 68.6L466.0 58.6L479.0 54.5L491.0 51.7L501.0 50.4L514.0 50.2L527.0 51.3L532.0 52.5L540.0 56.5L547.0 61.5L552.5 68.0L555.5 75.0L556.5 82.0L556.5 100.0L555.4 112.0L553.8 119.0L550.2 126.0L544.0 134.2L531.4 157.0L525.0 164.5L520.0 168.1L513.0 171.5L503.0 174.5L494.0 176.2Z" fill="#0000"/></g><g class="t" data-s="3"><clipPath id="c7"><path d="M641.0 176.1L631.0 176.8L615.0 174.4L603.0 170.3L595.0 165.2L591.0 161.6L586.6 156.0L574.0 133.0L568.5 126.0L565.7 121.0L563.7 114.0L562.1 95.0L562.0 84.0L563.6 74.0L565.7 69.0L569.4 64.0L576.0 58.2L582.0 54.7L590.0 51.7L596.0 50.6L618.0 50.4L632.0 52.5L641.0 54.7L661.0 61.9L669.0 65.5L681.0 72.7L700.0 88.6L708.0 98.0L715.6 112.0L720.3 124.0L721.1 130.0L720.6 137.0L717.2 148.0L715.4 151.0L710.0 157.0L699.0 163.8L692.0 169.7L686.0 172.4L680.0 173.4L659.0 173.9L641.0 176.1Z"/></clipPath><image href="img/jaw-gold.webp" width="1120" height="800" clip-path="url(#c7)"/><path d="M641.0 176.1L631.0 176.8L615.0 174.4L603.0 170.3L595.0 165.2L591.0 161.6L586.6 156.0L574.0 133.0L568.5 126.0L565.7 121.0L563.7 114.0L562.1 95.0L562.0 84.0L563.6 74.0L565.7 69.0L569.4 64.0L576.0 58.2L582.0 54.7L590.0 51.7L596.0 50.6L618.0 50.4L632.0 52.5L641.0 54.7L661.0 61.9L669.0 65.5L681.0 72.7L700.0 88.6L708.0 98.0L715.6 112.0L720.3 124.0L721.1 130.0L720.6 137.0L717.2 148.0L715.4 151.0L710.0 157.0L699.0 163.8L692.0 169.7L686.0 172.4L680.0 173.4L659.0 173.9L641.0 176.1Z" fill="#0000"/></g><g class="t" data-s="4"><clipPath id="c8"><path d="M831.0 233.1L824.0 234.0L813.0 232.5L797.0 228.3L782.0 222.0L772.0 218.7L743.0 215.4L731.0 210.6L720.0 202.4L714.3 195.0L711.3 189.0L704.6 161.0L712.0 154.6L717.3 147.0L720.4 136.0L720.3 125.0L724.0 120.3L729.0 116.6L754.0 104.5L765.0 101.4L775.0 101.3L788.0 103.5L800.0 108.8L808.5 116.0L819.1 129.0L830.1 148.0L838.5 167.0L848.5 195.0L849.4 201.0L849.0 207.0L847.4 214.0L844.6 221.0L839.5 228.0L835.0 231.3L831.0 233.1Z"/></clipPath><image href="img/jaw-gold.webp" width="1120" height="800" clip-path="url(#c8)"/><path d="M831.0 233.1L824.0 234.0L813.0 232.5L797.0 228.3L782.0 222.0L772.0 218.7L743.0 215.4L731.0 210.6L720.0 202.4L714.3 195.0L711.3 189.0L704.6 161.0L712.0 154.6L717.3 147.0L720.4 136.0L720.3 125.0L724.0 120.3L729.0 116.6L754.0 104.5L765.0 101.4L775.0 101.3L788.0 103.5L800.0 108.8L808.5 116.0L819.1 129.0L830.1 148.0L838.5 167.0L848.5 195.0L849.4 201.0L849.0 207.0L847.4 214.0L844.6 221.0L839.5 228.0L835.0 231.3L831.0 233.1Z" fill="#0000"/></g><g class="t" data-s="4"><clipPath id="c9"><path d="M911.0 325.3L903.0 325.7L894.0 323.4L828.0 289.6L819.0 283.3L814.7 279.0L810.7 273.0L809.5 269.0L807.3 254.0L808.2 232.0L810.0 231.5L824.0 233.6L833.0 232.0L839.0 228.0L841.0 225.8L844.2 221.0L847.0 214.0L848.6 207.0L848.7 198.0L847.0 191.1L840.6 174.0L840.9 171.0L860.0 161.1L869.0 154.0L875.0 151.7L886.0 152.6L900.0 158.9L911.0 167.1L922.1 180.0L926.4 188.0L929.4 196.0L939.4 232.0L943.4 249.0L944.9 262.0L944.4 277.0L943.2 291.0L940.5 300.0L935.0 309.7L928.0 317.6L922.0 321.2L911.0 325.3Z"/></clipPath><image href="img/jaw-gold.webp" width="1120" height="800" clip-path="url(#c9)"/><path d="M911.0 325.3L903.0 325.7L894.0 323.4L828.0 289.6L819.0 283.3L814.7 279.0L810.7 273.0L809.5 269.0L807.3 254.0L808.2 232.0L810.0 231.5L824.0 233.6L833.0 232.0L839.0 228.0L841.0 225.8L844.2 221.0L847.0 214.0L848.6 207.0L848.7 198.0L847.0 191.1L840.6 174.0L840.9 171.0L860.0 161.1L869.0 154.0L875.0 151.7L886.0 152.6L900.0 158.9L911.0 167.1L922.1 180.0L926.4 188.0L929.4 196.0L939.4 232.0L943.4 249.0L944.9 262.0L944.4 277.0L943.2 291.0L940.5 300.0L935.0 309.7L928.0 317.6L922.0 321.2L911.0 325.3Z" fill="#0000"/></g><g class="t" data-s="5"><clipPath id="c10"><path d="M900.0 441.1L883.0 440.3L875.0 438.4L867.0 435.3L860.0 431.5L856.0 428.3L850.3 423.0L845.5 417.0L837.6 402.0L834.7 390.0L835.5 379.0L840.7 361.0L846.2 346.0L848.6 337.0L850.5 334.0L857.1 328.0L875.2 315.0L878.0 314.5L894.0 323.0L900.5 325.0L909.0 325.3L919.0 322.1L928.0 317.1L935.0 309.1L941.0 297.9L943.3 288.0L945.0 287.1L949.0 287.6L952.0 288.7L958.0 292.6L966.5 301.0L983.2 325.0L993.4 343.0L995.4 353.0L995.6 366.0L993.3 391.0L990.7 404.0L987.6 411.0L983.5 417.0L980.0 420.5L975.0 423.6L954.0 428.8L937.0 435.6L900.0 441.1Z"/></clipPath><image href="img/jaw-gold.webp" width="1120" height="800" clip-path="url(#c10)"/><path d="M900.0 441.1L883.0 440.3L875.0 438.4L867.0 435.3L860.0 431.5L856.0 428.3L850.3 423.0L845.5 417.0L837.6 402.0L834.7 390.0L835.5 379.0L840.7 361.0L846.2 346.0L848.6 337.0L850.5 334.0L857.1 328.0L875.2 315.0L878.0 314.5L894.0 323.0L900.5 325.0L909.0 325.3L919.0 322.1L928.0 317.1L935.0 309.1L941.0 297.9L943.3 288.0L945.0 287.1L949.0 287.6L952.0 288.7L958.0 292.6L966.5 301.0L983.2 325.0L993.4 343.0L995.4 353.0L995.6 366.0L993.3 391.0L990.7 404.0L987.6 411.0L983.5 417.0L980.0 420.5L975.0 423.6L954.0 428.8L937.0 435.6L900.0 441.1Z" fill="#0000"/></g><g class="t" data-s="5"><clipPath id="c11"><path d="M976.0 525.1L966.0 525.8L944.0 520.9L930.0 520.3L911.0 514.6L901.0 508.8L896.7 505.0L891.7 499.0L888.5 494.0L884.6 485.0L882.4 471.0L882.6 461.0L883.6 452.0L885.5 442.0L887.0 440.5L900.0 440.7L937.0 435.3L953.0 428.7L972.3 424.0L977.0 422.1L983.0 417.1L988.2 409.0L991.4 400.0L993.6 385.0L996.0 384.3L1005.0 387.4L1010.0 390.3L1014.1 394.0L1019.5 402.0L1030.5 426.0L1036.2 439.0L1039.5 450.0L1040.0 463.0L1038.5 480.0L1036.3 493.0L1033.4 503.0L1029.3 510.0L1022.7 516.0L1019.0 517.5L996.0 520.8L976.0 525.1Z"/></clipPath><image href="img/jaw-gold.webp" width="1120" height="800" clip-path="url(#c11)"/><path d="M976.0 525.1L966.0 525.8L944.0 520.9L930.0 520.3L911.0 514.6L901.0 508.8L896.7 505.0L891.7 499.0L888.5 494.0L884.6 485.0L882.4 471.0L882.6 461.0L883.6 452.0L885.5 442.0L887.0 440.5L900.0 440.7L937.0 435.3L953.0 428.7L972.3 424.0L977.0 422.1L983.0 417.1L988.2 409.0L991.4 400.0L993.6 385.0L996.0 384.3L1005.0 387.4L1010.0 390.3L1014.1 394.0L1019.5 402.0L1030.5 426.0L1036.2 439.0L1039.5 450.0L1040.0 463.0L1038.5 480.0L1036.3 493.0L1033.4 503.0L1029.3 510.0L1022.7 516.0L1019.0 517.5L996.0 520.8L976.0 525.1Z" fill="#0000"/></g><g class="t" data-s="6"><clipPath id="c12"><path d="M948.0 675.0L942.0 675.9L934.0 675.3L923.0 672.3L915.0 668.3L910.5 665.0L905.6 660.0L902.7 656.0L897.9 646.0L892.5 629.0L887.1 603.0L878.8 580.0L876.7 568.0L877.7 552.0L884.6 524.0L888.9 518.0L893.0 514.2L899.0 510.4L902.0 509.4L911.0 514.2L931.0 520.2L944.0 520.6L966.0 525.4L981.0 524.1L996.0 520.5L1019.0 517.2L1022.0 516.0L1029.0 509.8L1032.0 505.2L1034.8 498.0L1036.0 497.5L1044.0 503.6L1050.5 515.0L1057.4 530.0L1059.4 536.0L1061.2 545.0L1061.7 556.0L1061.0 566.4L1065.5 590.0L1065.6 608.0L1062.6 623.0L1054.3 645.0L1050.3 652.0L1046.6 656.0L1042.0 659.4L1036.0 661.6L1030.0 661.8L1015.0 658.8L1006.0 657.9L997.0 657.8L989.0 660.0L971.0 667.5L948.0 675.0Z"/></clipPath><image href="img/jaw-gold.webp" width="1120" height="800" clip-path="url(#c12)"/><path d="M948.0 675.0L942.0 675.9L934.0 675.3L923.0 672.3L915.0 668.3L910.5 665.0L905.6 660.0L902.7 656.0L897.9 646.0L892.5 629.0L887.1 603.0L878.8 580.0L876.7 568.0L877.7 552.0L884.6 524.0L888.9 518.0L893.0 514.2L899.0 510.4L902.0 509.4L911.0 514.2L931.0 520.2L944.0 520.6L966.0 525.4L981.0 524.1L996.0 520.5L1019.0 517.2L1022.0 516.0L1029.0 509.8L1032.0 505.2L1034.8 498.0L1036.0 497.5L1044.0 503.6L1050.5 515.0L1057.4 530.0L1059.4 536.0L1061.2 545.0L1061.7 556.0L1061.0 566.4L1065.5 590.0L1065.6 608.0L1062.6 623.0L1054.3 645.0L1050.3 652.0L1046.6 656.0L1042.0 659.4L1036.0 661.6L1030.0 661.8L1015.0 658.8L1006.0 657.9L997.0 657.8L989.0 660.0L971.0 667.5L948.0 675.0Z" fill="#0000"/></g><g class="t" data-s="6"><clipPath id="c13"><path d="M1010.0 757.2L1006.0 757.3L998.0 753.7L981.0 748.6L972.0 750.4L958.0 751.0L946.0 755.6L938.0 755.4L927.0 753.1L904.0 739.6L897.0 733.1L889.8 724.0L883.4 713.0L879.2 702.0L878.5 669.0L880.8 657.0L883.4 652.0L888.0 648.3L897.0 644.3L903.8 657.0L907.0 661.2L914.0 667.2L921.0 671.1L927.0 673.1L934.6 675.0L941.0 675.6L949.0 674.4L971.0 667.1L986.0 660.7L996.0 657.6L1003.0 657.3L1014.0 658.3L1033.0 661.6L1039.0 660.2L1045.0 656.8L1046.7 657.0L1049.2 677.0L1048.6 687.0L1046.2 697.0L1041.9 707.0L1040.4 721.0L1038.3 729.0L1033.7 738.0L1025.5 748.0L1019.0 753.3L1010.0 757.2Z"/></clipPath><image href="img/jaw-gold.webp" width="1120" height="800" clip-path="url(#c13)"/><path d="M1010.0 757.2L1006.0 757.3L998.0 753.7L981.0 748.6L972.0 750.4L958.0 751.0L946.0 755.6L938.0 755.4L927.0 753.1L904.0 739.6L897.0 733.1L889.8 724.0L883.4 713.0L879.2 702.0L878.5 669.0L880.8 657.0L883.4 652.0L888.0 648.3L897.0 644.3L903.8 657.0L907.0 661.2L914.0 667.2L921.0 671.1L927.0 673.1L934.6 675.0L941.0 675.6L949.0 674.4L971.0 667.1L986.0 660.7L996.0 657.6L1003.0 657.3L1014.0 658.3L1033.0 661.6L1039.0 660.2L1045.0 656.8L1046.7 657.0L1049.2 677.0L1048.6 687.0L1046.2 697.0L1041.9 707.0L1040.4 721.0L1038.3 729.0L1033.7 738.0L1025.5 748.0L1019.0 753.3L1010.0 757.2Z" fill="#0000"/></g></svg></div>
+<div class="file" aria-live="polite"><div class="fb"><span>Case file</span><span>Jane Demo</span></div><div class="body"><p id="ct"></p><h3 id="hl"></h3><p id="tx"></p><dl class="own"><dt>Who has it</dt><dd id="ow"></dd><dt>What’s next</dt><dd id="nx"></dd></dl><ul id="fl"></ul></div><div class="st"><button id="pv" type="button">Back</button><button id="nt" type="button">Next stage</button></div></div></div>
+<p class="note">Jane Demo is a made-up patient. The stages follow the Implanted Wisdom portal. Tooth models: BodyParts3D, © The Database Center for Life Science, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, modified.</p></div></section>
+<section class="cream beyond"><div class="in"><h2>And Beyond...</h2><p>The journey continues with more exciting updates</p></div></section>
+<section class="tealb doc"><div class="in"><img src="img/dr-pulver.webp" alt="Dr. L. Eric Pulver" width="700" height="954"><div class="bio"><h2>Built For &amp; Led By a Surgeon</h2><p class="lead" style="margin-top:22px">Dr. L. Eric Pulver, DDS, FRCD(C)</p><div class="row"><a class="btn" href="founder.html">Read Full Bio</a></div></div></div></section><section class="cta"><div class="in"><h2>Your Next Step</h2><div class="row"><a class="btn" href="partner.html">Request an Introduction Call</a></div></div></section></main><footer><div class="in"><span>© 2026 Implanted Wisdom</span><nav aria-label="Footer"><a href="the-system.html">The System</a><a href="training-tech.html">Training &amp; Tech</a><a href="partner.html">Partner With Us</a><a href="https://portal.implantedwisdom.com/">Partner Login</a></nav></div></footer><script>
+/* Wind: gusts cross the tree left to right; each leaf is a damped spring on its stem. */
+{const L=[...document.querySelectorAll('.leaf')].map((e,i)=>{const[x,y,p]=e.dataset.v.split(',').map(Number),f=.62+(i*37%13)/13*.42;return{e,x,y,p,i,w:f*6.283,z:.13+(i*7%5)*.015,a:0,v:0}}),C=document.querySelector('.crown');
+if(C){const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,n=t=>(Math.sin(t)+Math.sin(t*1.618+1.3)+Math.sin(t*.531+4.1)+.6*Math.sin(t*2.77+2.2))/3.6;
+let T=0,last=0,hit=calm,ca=0,cv=0;
+const step=dt=>{T+=dt;if(!hit&&T>1.05){hit=true;cv=5;for(const l of L)l.v+=(l.x>=0?1:-1)*(70+l.i*9%40)}
+const env=Math.max(0,.55+.6*n(T*.42+2)),g=p=>n(T*1.15-p*1.9)*env;
+ca+=cv*dt;cv+=(-30*ca-1.6*cv+30*1.1*g(.5))*dt;
+for(const l of L){const W=g(l.p),U=.55*n(T*2.3-l.p*2.4+l.i*1.7)*env,q=(-l.y*W+l.x*U)*15+1.6*n(T*5.1+l.i*2.9)*env;l.v+=(l.w*l.w*(q-l.a)-2*l.z*l.w*l.v)*dt;l.a+=l.v*dt}};
+const draw=now=>{let d=last?Math.min(.05,(now-last)/1000):0;last=now;while(d>0){step(Math.min(d,.008));d-=.008}
+C.style.rotate=ca.toFixed(3)+'deg';for(const l of L)l.e.style.rotate=l.a.toFixed(2)+'deg';requestAnimationFrame(draw)};requestAnimationFrame(draw)}}
+{const h=new Date().getHours(),q=document.getElementById('hi');if(q)q.textContent=h<12?'Good morning':h<18?'Good afternoon':'Good evening'}
+if(document.getElementById('jaw')){const S=[
+["Records","Everything in one place","Your team uploads the scans, photos and X-rays into one case file. The portal shows what’s still missing.","Your team","Case work-up",["CBCT","Intraoral scans","Photos","Documents"]],
+["Case work-up","Read the patient first","The surgeon studies bone, space, smile line and health history, and decides what this patient needs.","You, with Implanted Wisdom","Design",["Esthetic work-up","Arch and restoration type","Case notes"]],
+["Design","The teeth come before the surgery","A designer builds the planned teeth from the records, so the surgery is planned toward the result.","Case designer","Your review",["Pre-surgical wax-up","Design messages"]],
+["Surgeon approval","Nothing moves until you approve","You review the design in the portal, ask for changes, and sign off. The final call on every case stays with the operating surgeon.","You","Surgery date confirmed",["Design preview","Surgeon notes","Approval"]],
+["Surgery day","A plan the whole room knows","Implants are placed, positions are captured with photogrammetry, and the provisional is made to fit. In early cases, we’re there with you.","You and your team","Healing and review",["Surgery-day scans","Photogrammetry","Surgery-day checklist"]],
+["Final teeth","Checked before it’s finished","Once the patient has healed, bite, shape and shade are checked in the temporary teeth before the final bridge is made.","You, the designer and the lab","Delivery",["Temporary bridge checklist","Final design","Patient sign-off"]],
+["Follow-up","A clear hand-off","The patient knows how to care for the teeth, and the referring dentist knows who does what from here.","Your team and the referring dentist","Regular maintenance",["Hygiene instructions","Referring dentist update"]]];
+const ANG=[37.8, 57.5, 78.0, 101.9, 122.4, 142.1, 200],$=i=>document.getElementById(i),T=[...document.querySelectorAll('.t')];let k=3;
+const go=n=>{k=Math.max(0,Math.min(6,n));const s=S[k];$('ct').textContent=`Stage ${k+1} of 7: ${s[0]}`;$('hl').textContent=s[1];$('tx').textContent=s[2];$('ow').textContent=s[3];$('nx').textContent=s[4];$('fl').replaceChildren(...s[5].map(x=>Object.assign(document.createElement('li'),{textContent:x})));$('jaw').style.setProperty('--a',ANG[k]+'deg');T.forEach(t=>t.classList.toggle('at',+t.dataset.s===k));$('pv').disabled=k===0;$('nt').disabled=k===6};
+T.forEach(t=>t.addEventListener('click',()=>go(+t.dataset.s)));$('pv').onclick=()=>go(k-1);$('nt').onclick=()=>go(k+1);go(3)}
+</script></body></html>
